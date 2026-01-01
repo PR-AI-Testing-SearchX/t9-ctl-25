@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "exclude": [
+    "jest.config.ts",
+    "eslint.config.mjs",
+    "playwright.config.ts",
+    "./coverage",
+    "./dist",
+    "./tools",
+    "./playwright",
+    "./tests",
+    "./tests-e2e"
+  ],
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  }
+}

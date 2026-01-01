@@ -1,0 +1,86 @@
+@use 'colours';
+@use 'wg';
+@use 'autocomplete';
+@use 'filters';
+
+.wg {
+  .govuk-header__link:hover {
+    border: none;
+  }
+
+  .govuk-header__content {
+    display: none;
+  }
+
+  .govuk-header {
+    background: colours.$charcoal;
+    border-bottom: 0px;
+    padding: 20px 0px;
+    height: 34px;
+  }
+
+  .govuk-phase-banner {
+    .govuk-phase-banner__content {
+      font-size: 1rem;
+      line-height: 1.25;
+    }
+  }
+
+  .wg-header {
+    background-color: colours.$charcoal;
+  }
+
+  .govuk-header__container {
+    border-bottom: none;
+    padding-top: 0px;
+  }
+
+  .govuk-template {
+    background-color: colours.$white;
+  }
+
+  .govuk-pagination__link {
+    color: colours.$red;
+  }
+
+  .govuk-pagination__item--current {
+    background-color: inherit;
+  }
+
+  .tasklist-no-border:first-child {
+    border-top: none;
+  }
+
+  .tasklist-no-border {
+    border-bottom: none;
+  }
+
+  .search-form {
+    display: flex;
+  }
+
+  .inline-spinner {
+    display: inline-block;
+    height: 50px;
+    width: 50px;
+    vertical-align: middle;
+    margin-left: 50px;
+  }
+
+  .search-result-count {
+    font-weight: 400;
+  }
+
+  .search-result {
+    .summary {
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    mark {
+      background-color: colours.$whiteblue;
+    }
+  }
+}

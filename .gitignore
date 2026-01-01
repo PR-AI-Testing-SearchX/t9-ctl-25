@@ -1,0 +1,52 @@
+*.seed
+*.log
+*.dat
+*.out
+*.pid
+*.gz
+*.swp
+
+pids
+logs
+results
+tmp
+
+# We build these.
+src/shared/public/css/app.css
+src/shared/public/css/app.css.map
+
+# Coverage reports
+coverage
+
+# API keys and secrets
+.env
+
+# Dependency directory
+node_modules
+bower_components
+
+# Editors
+.idea
+*.iml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Ignore built ts files
+dist/**/*
+
+# ignore yarn.lock
+yarn.lock
+
+# Ignore playwright generated files
+playwright/*
+
+# Production dataset check progress file
+datasets-progress.json
+failing-datasets.txt
+
+# ignore IDE settings
+.vscode/
+.nova/
+.claude/

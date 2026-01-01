@@ -1,0 +1,2195 @@
+{
+  "app_title": "StatsCymru",
+  "developer_warning": "<strong class=\"govuk-tag govuk-tag--red govuk-phase-banner__content__tag\">Warning</strong> Tudalen datblygwr yw hon ac nid yw wedi bod trwy waith ymchwil gyda defnyddwyr",
+  "developer_tag": "<span class=\"govuk-tag govuk-tag--yellow govuk-phase-banner__content__tag\">Developer Page</span>",
+  "external_tag": "<span class=\"govuk-tag govuk-tag--orange govuk-phase-banner__content__tag\">External Page</span>",
+  "toc": "Cynnwys",
+  "user_roles": {
+    "editor": "Golygydd",
+    "approver": "Cymeradwywr"
+  },
+  "buttons": {
+    "continue": "Parhau",
+    "back": "Yn ôl",
+    "cancel": "Canslo",
+    "upload_csv": "Parhau",
+    "preview": "Rhagolwg (yn agor mewn tab newydd)",
+    "refresh": "Adnewyddu'r Dudalen",
+    "create_table": "Creu Tabl"
+  },
+  "badge": {
+    "dataset_status": {
+      "new": "Set ddata newydd",
+      "live": "Set ddata fyw",
+      "archived": "Set ddata wedi'i harchifo"
+    },
+    "publishing_status": {
+      "incomplete": "Anghyflawn",
+      "update_incomplete": "Diweddariad yn anghyflawn",
+      "pending_approval": "Heb ei gymeradwyo eto",
+      "update_pending_approval": "Diweddariad heb ei gymeradwyo eto",
+      "changes_requested": "Materion i'w datrys",
+      "scheduled": "Wedi'i drefnu",
+      "update_scheduled": "Diweddariad wedi'i drefnu",
+      "published": "Cyhoeddwyd",
+      "unpublished": "Heb ei chyhoeddi",
+      "unpublish_requested": "Cais datgyhoeddi wedi'i wneud",
+      "archive_requested": "Cais archifo wedi'i wneud",
+      "unarchive_requested": "Cais dadarchifo wedi'i wneud"
+    }
+  },
+  "pagination": {
+    "previous": "Blaenorol",
+    "next": "Nesaf",
+    "update": "Diweddaru",
+    "page_size": "Maint y dudalen"
+  },
+  "header": {
+    "product_name": "StatsCymru V3.0",
+    "beta": "Beta",
+    "feedback": "Rydych chi'n edrych ar fersiwn newydd o StatsCymru. Gallwch <a class=\"govuk-link\" rel=\"noreferrer noopener\" target=\"_blank\" href=\"https://forms.gle/4uiBVfzarkSE62rr7\"> roi cymorth am ddefnyddio'r gwasanaeth</a> neu gael cymorth ar <a class=\"govuk-link\" rel=\"noreferrer noopener\" target=\"_blank\" href=\"http://statswales3support.slack.com\">Slack</a>.",
+    "logo": "Logo StatsCymru",
+    "not_prod": {
+      "warning": "Amgylchedd profi — nid ar gyfer cyhoeddi. Defnyddiwch <a class=\"govuk-link\" rel=\"noreferrer noopener\" target=\"_blank\" href=\"https://publisher.stats.gov.wales\">wefan byw StatsCymru</a> i gyhoeddi setiau data."
+    },
+    "search": {
+      "label": "Chwilio",
+      "button": "Cyflwyno chwiliad"
+    },
+    "navigation": {
+      "wghome": "Llywodraeth Cymru",
+      "wgurl": "https://www.llyw.cymru",
+      "home": "Hafan StatsCymru",
+      "menu_home": "Hafan",
+      "menu": "Dewislen",
+      "skip_to_content": "Neidio i'r prif gynnwys",
+      "publish_dataset": "Cyhoeddi set ddata",
+      "guidance": "Canllawiau",
+      "list_datasets": "Rhestru setiau data",
+      "logout": "Allgofnodi",
+      "login": "Mewngofnodi",
+      "developer": "Datblygwr",
+      "groups": "Grwpiau",
+      "users": "Defnyddwyr"
+    }
+  },
+  "breadcrumbs": {
+    "home": "Hafan",
+    "dataset_location": "Mae'r set ddata hon i'w chael yn:"
+  },
+  "cookies": {
+    "banner": {
+      "required": {
+        "summary": "Rydym wedi cadw rhai ffeiliau o’r enw cwcis ar eich dyfais.  Mae’r cwcis hyn yn hanfodol er mwyn i’r wefan weithio."
+      },
+      "optional": {
+        "summary": "Hoffem gadw rhai cwcis hefyd er mwyn helpu i wella’r wefan trwy gasglu ac adrodd gwybodaeth am y ffordd yr ydych yn ei defnyddio."
+      },
+      "buttons": {
+        "accept_all": "Derbyn pob cwci",
+        "change_settings": "Newid gosodiadau cwcis"
+      }
+    },
+    "settings": {
+      "measuring": {
+        "options": {
+          "reject": "Peidiwch â defnyddio unrhyw gwcis sy’n mesur fy nefnydd o’r wefan",
+          "accept": "Defnyddiwch gwcis sy’n mesur fy nefnydd o’r wefan"
+        }
+      },
+      "buttons": {
+        "submit": "Cadw newidiadau"
+      },
+      "not_saved": {
+        "heading": "Nid yw eich gosodiadau cwcis wedi cael eu cadw eto",
+        "content": "Mae StatsCymru yn gosod cwcis pan fyddwch yn ymweld â’n gwefan.  Gallwch ddewis newid y gosodiadau hyn i’r hyn yr ydych yn ei ffafrio.  Bydd angen i chi gadw'r dudalen hon gyda’ch dewisiadau newydd."
+      },
+      "saved": {
+        "heading": "Cadwyd eich gosodiadau cwcis",
+        "link": "Dychwelyd i’r dudalen yr oeddech yn edrych arni"
+      }
+    }
+  },
+  "footer": {
+    "top_of_page": "Yn ôl i'r brig",
+    "contact_us": "Cysylltu â ni",
+    "accessibility": "Hygyrchedd",
+    "copyright_statement": "Datganiad hawlfraint",
+    "cookies": "Cwcis",
+    "privacy": "Preifatrwydd",
+    "terms_conditions": "Amodau a thelerau",
+    "modern_slavery": "Datganiad caethwasiaeth fodern",
+    "alternative_languages": "Ieithoedd amgen",
+    "welsh_gov": "Llywodraeth Cymru",
+    "contact_us_link": "https://www.llyw.cymru/cysylltiadau-ar-gyfer-ystadegau",
+    "accessibility_link": "https://www.llyw.cymru/datganiad-hygyrchedd-llywcymru",
+    "copyright_statement_link": "https://www.llyw.cymru/datganiad-hawlfraint",
+    "privacy_link": "https://www.llyw.cymru/ymgysylltiad-defnyddwyr-ystadegau-hysbysiad-preifatrwydd-html",
+    "terms_conditions_link": "https://www.llyw.cymru/telerau-ac-amodau",
+    "modern_slavery_link": "https://www.llyw.cymru/datganiad-caethwasiaeth-fodern-llywodraeth-cymru",
+    "alternative_languages_link": "https://www.llyw.cymru/ieithoedd-amgen"
+  },
+  "login": {
+    "heading": "Mewngofnodi",
+    "buttons": {
+      "entraid": "Microsoft",
+      "google": "Google",
+      "local": "Ffurflen"
+    },
+    "error": {
+      "summary_title": "Mae problem wedi codi",
+      "generic": "Nid oedd modd eich mewngofnodi. Rhowch gynnig arall yn nes ymlaen.",
+      "expired": "Mae eich sesiwn wedi dod i ben. Mae angen i chi fewngofnodi eto."
+    },
+    "form": {
+      "notice_header": "Pwysig",
+      "notice_1": "Mae'r enw defnyddiwr a roddom i chi yn un dros dro. Dim ond yn ystod y rownd brofi hon y byddwch yn gallu ei ddefnyddio i fewngofnodi.",
+      "notice_2": "Peidiwch â lanlwytho unrhyw ddata sensitif neu ddata na ddylai defnyddwyr eraill StatsCymru gael mynediad iddo.",
+      "username": {
+        "label": "Enw defnyddiwr",
+        "error": "Nodwch eich enw defnyddiwr"
+      },
+      "submit": "Mewngofnodi"
+    }
+  },
+  "homepage": {
+    "heading": "Setiau data",
+    "search": {
+      "placeholder": "Chwilio setiau data yn ôl teitl",
+      "button": "Chwilio"
+    },
+    "table": {
+      "id": "ID",
+      "title": "Teitl",
+      "group": "Grŵp",
+      "last_updated": "Diweddarwyd y tro diwethaf",
+      "dataset_status": "Statws y set ddata",
+      "publish_status": "Statws cyhoeddi",
+      "not_translated": "Heb ei gyfieithu eto"
+    },
+    "no_results": {
+      "summary": "Nid oes gennych chi fynediad i unrhyw setiau data. Rydych chi naill ai wedi:",
+      "summary_1": "cael eich ychwanegu i grŵp heb unrhyw setiau data ynddo",
+      "summary_2": "heb gael mynediad fel golygydd neu gymeradwywr i unrhyw grwpiau"
+    },
+    "status": {
+      "new": "Newydd",
+      "live": "Byw",
+      "offline": "All-lein",
+      "archived": "Archifwyd"
+    },
+    "buttons": {
+      "create": "Creu set ddata newydd"
+    }
+  },
+  "guidance": {
+    "title": "Canllawiau ar gyfer StatsCymru 3 (SW3)"
+  },
+  "dataset_view": {
+    "key_information": {
+      "heading": "Prif wybodaeth",
+      "title": "Teitl y set ddata",
+      "last_update": "Diweddariad mwyaf diweddar",
+      "next_update": "Disgwylir y diweddariad nesaf",
+      "next_update_missing": "Disgwylir y diweddariad nesaf ond nid yw wedi cael ei gofnodi eto",
+      "next_update_replacement": "Ni ddisgwylir i'r set ddata hon gael ei diweddaru, ond disgwylir iddi gael ei disodli yn y dyfodol",
+      "next_update_none": "Ni ddisgwylir i'r set ddata hon gael ei diweddaru, na'i disodli yn y dyfodol",
+      "data_provider": "Darparwr data",
+      "data_providers": "Darparwr data {{index}}",
+      "data_source": "Ffynhonnell y data",
+      "data_sources": "Ffynhonnell y data {{index}}",
+      "no_source": "Dim ffynhonnell benodol gan ddarparwr y data",
+      "data_categories": "Categorïau data",
+      "time_covered": "Cyfnod amser dan sylw",
+      "time_period": "{{start}} i {{end}}",
+      "update_missing": "Dyddiad cyhoeddi heb ei nodi eto",
+      "not_updated": "Ni chaiff y set ddata hon ei diweddaru"
+    },
+    "downloads": {
+      "heading": "Lawrlwythiadau"
+    },
+    "notes": {
+      "heading": "Nodiadau data",
+      "shorthand": "Defnyddir <a class=\"govuk-link\" href=\"{{shorthand_url}}\" target=\"_blank\">Llawfer safonol</a> yn y tabl hwn:",
+      "revisions": "Diwygiadau",
+      "data_value_shorthand": "Llaw-fer gwerth data",
+      "rounding": "Talgrynnu wedi'i wneud",
+      "no_rounding": "Heb ei dalgrynnu",
+      "a": "Cyfartaledd",
+      "b": "Cyfres toriad mewn amser",
+      "c": "Gwybodaeth gyfrinachol",
+      "e": "Amcangyfrifedig",
+      "f": "Rhagolwg",
+      "k": "Ffigwr isel",
+      "ns": "Ddim yn arwyddocaol yn ystadegol",
+      "p": "Amodol",
+      "r": "Diwygiedig",
+      "s": "Yn arwyddocaol yn ystadegol ar lefel 5% neu 0.05",
+      "ss": "Yn arwyddocaol yn ystadegol ar lefel 1% neu 0.01",
+      "sss": "Yn arwyddocaol yn ystadegol ar lefel 0.1% neu 0.001",
+      "t": "Cyfanswm",
+      "u": "Dibynadwyedd isel",
+      "w": "Dim wedi eu cofnodi yn yr arolwg",
+      "x": "Ddim ar gael",
+      "z": "Amherthnasol"
+    },
+    "about": {
+      "heading": "Am y set ddata hon",
+      "overview": "Trosolwg",
+      "summary": "Crynodeb o’r set ddata a newidynnau",
+      "data_collection": "Cyfrifo neu gasglu data",
+      "statistical_quality": "Ansawdd ystadegol",
+      "rounding": "Talgrynnu wedi'i wneud",
+      "designation": "Dynodiad",
+      "designations": {
+        "official": "Ystadegau swyddogol",
+        "accredited": "Ystadegau swyddogol achrededig",
+        "in_development": "Ystadegau swyddogol yn cael eu datblygu",
+        "management": "Gwybodaeth reoli",
+        "none": "Dim dynodiad"
+      },
+      "related_reports": "Adroddiadau cysylltiedig"
+    },
+    "published": {
+      "heading": "Cyhoeddwyd gan",
+      "org": "Sefydliad",
+      "contact": "E-bost cysylltu"
+    },
+    "buttons": {
+      "csv": "Lawrlwytho fel CSV",
+      "excel": "Lawrlwytho fel Excel",
+      "json": "Lawrlwytho fel JSON",
+      "duckdb": "Lawrlwytho fel DuckDB"
+    },
+    "contents": "Cynnwys",
+    "download": "Lawrlwytho",
+    "download_as": {
+      "csv": "Lawrlwytho fel CSV",
+      "parquet": "Lawrlwytho fel Parquet",
+      "excel": "Lawrlwytho fel Excel",
+      "duckdb": "Lawrlwytho fel DuckDB"
+    },
+    "table_preview": "Rhagolwg o’r tabl [At ddefnydd cyhoeddwr yn unig]",
+    "table_note": "Ni ddangosir hwn i’r defnyddiwr",
+    "not_entered": "Heb ei nodi eto",
+    "not_selected": "Heb ei ddewis eto",
+    "not_available": "Ddim ar gael",
+    "categories_missing": "Data cyfeirio heb ei ddewis eto",
+    "period_cover_missing": "Gwybodaeth am y dyddiad heb ei nodi eto"
+  },
+  "publish": {
+    "header": {
+      "overview": "Dychwelyd i restr tasgau y set ddata",
+      "back": "Yn ôl"
+    },
+    "cube_preview": {
+      "panel": "Rhagolwg yw hwn o’r set ddata hon.",
+      "heading": "Prif wybodaeth"
+    },
+    "delete_draft": {
+      "dataset": {
+        "heading": "Trwy barhau, rydych chi’n cadarnhau y dylid dileu’r set ddata hon",
+        "message": "Gwaredir yr holl ddata ar gyfer y set ddata hon yn barhaol. Ni ellir dadwneud hyn.",
+        "button": "Dileu’r set ddata",
+        "success": "Dilëwyd y set ddata yn llwyddiannus",
+        "error": "Methwyd â dileu’r set ddata oherwydd gwall ar y gweinydd"
+      },
+      "update": {
+        "heading": "Trwy barhau, rydych chi’n cadarnhau y dylid dileu’r diweddariad hwn",
+        "message": "Gwaredir yr holl ddata o’r diweddariad hwn yn barhaol, ond ni effeithir ar y set ddata a gyhoeddwyd. Ni ellir dadwneud hyn.",
+        "button": "Dileu’r diweddariad",
+        "success": "Dilëwyd y diweddariad yn llwyddiannus",
+        "error": "Methwyd â dileu’r diweddariad oherwydd gwall ar y gweinydd"
+      }
+    },
+    "start": {
+      "title": "Creu set ddata newydd",
+      "p1": "I greu set ddata newydd, bydd angen:",
+      "data_table": "tabl data sy’n cynnwys gwerthoedd data a chyfeiriadau at bob dimensiwn perthnasol",
+      "lookup_table": "unrhyw dablau am-edrych a gynhyrchir gan y defnyddiwr, y bydd angen i chi eu cynnwys (pan fo hynny’n berthnasol)",
+      "metadata": "metadata am y set ddata hon yn yr iaith yr ydych chi’n edrych ar y gwasanaeth hwn",
+      "errors": {
+        "no_groups": "Rhaid i chi fod yn olygydd mewn o leiaf un grŵp er mwyn creu set ddata"
+      }
+    },
+    "dimension_name": {
+      "dimension_heading": "Beth ddylid galw’r dimensiwn hwn ar wefan StatsCymru?",
+      "measure_heading": "Beth ddylid galw’r mesur hwn ar wefan StatsCymru?",
+      "hint": "Dylai enw’r dimensiwn:",
+      "concise": "fod yn gryno ac esbonio’r hyn sydd yn y dimensiwn yn glir",
+      "unique": "bod yn wahanol i enwau dimensiwn eraill yn y set ddata hon",
+      "language": "cael ei nodi yn yr iaith yr ydych chi’n edrych ar y gwasanaeth hwn"
+    },
+    "dimension_type_chooser": {
+      "heading": "Ychwanegu data cyfeirio",
+      "subheading": "Dimensiwn",
+      "question": "Pa fath o ddata sydd yn y dimensiwn hwn?",
+      "chooser": {
+        "age": "Oedran",
+        "date": "Dyddiadau",
+        "ethnicity": "Ethnigrwydd",
+        "geography": "Daearyddiaeth",
+        "number": "Rhifau (nid oes angen tabl am-edrych)",
+        "religion": "Crefydd",
+        "sex_gender": "Rhyw a rhywedd",
+        "text": "Testun (nid oes angen tabl am-edrych)",
+        "time": "Amseroedd",
+        "lookup": "Rhywbeth arall"
+      }
+    },
+    "time_dimension_chooser": {
+      "heading": "Creu dimensiwn sy’n cynnwys dyddiadau",
+      "subheading": "Dyddiadau",
+      "showing": "Sampl o {{rows}} o {{total}} rhes.",
+      "question": "Pa fath o ddyddiadau sydd yn y dimensiwn?",
+      "chooser": {
+        "period": "Cyfnodau",
+        "period-hint": "Er enghraifft, misoedd neu flynyddoedd y mae gwerthoedd data yn berthnasol iddynt",
+        "point": "Pwyntiau penodol",
+        "point-hint": "Er enghraifft, dyddiadau penodol pan gasglwyd gwerthoedd data",
+        "rolling": "Cyfnodau amser treigl neu sy'n gorgyffwrdd",
+        "rolling-hint": "Er enghraifft, gwerthoedd blynyddol cronnol bob 3 mis"
+      }
+    },
+    "number_chooser": {
+      "heading": "Creu dimensiwn sy’n cynnwys rhifau",
+      "review_heading": "Gwirio’r dimensiwn",
+      "subheading": "Rhifau",
+      "showing": "Sampl o {{rows}} o {{total}} rhes.",
+      "question": "Pa fath o rifau sydd yn y dimensiwn hwn?",
+      "chooser": {
+        "integer": "Rhifau cyfan",
+        "decimal": "Rhifau degol",
+        "decimal_places": "Sawl lle degol y dylid eu dangos?"
+      },
+      "confirm": "Trwy barhau, rydych chi’n cadarnhau bod y dimensiwn yn gywir."
+    },
+    "lookup_table_review": {
+      "heading": "Gwirio’r tabl am-edrych",
+      "explain": "Ychwanegwyd y tabl am-edrych a lanlwythwyd i dabl am-edrych safonol. Efallai y bydd colofnau yn y tabl am-edrych safonol hwn nad oeddent yn y tabl am-edrych a lanlwythwyd.",
+      "dimension_heading": "Gwirio’r dimensiwn",
+      "showing": "Dangos sampl o {{rows}} o {{total}} rhes.",
+      "confirm": "Trwy barhau, rydych chi’n cadarnhau bod y tabl am-edrych yn gywir.",
+      "dimension_confirm": "Trwy barhau, rydych chi’n cadarnhau bod y dimensiwn yn ymddangos yn gywir.",
+      "go_back": "Dewis tabl am-edrych gwahanol",
+      "choose_different": "Dewis data cyfeirio gwahanol",
+      "change_lookup_table": "Disodli tabl am-edrych",
+      "change_date_format": "Newid fformatiau y dyddiadau",
+      "change_dimension_type": "Newid y math o ddata sydd yn y dimensiwn hwn",
+      "column_headers": {
+        "fact_table": "Tabl ffeithiau:",
+        "lookup_table": "Tabl am-edrych:",
+        "description": "Disgrifiad",
+        "description_en": "Disgrifiad (Saesneg)",
+        "description_cy": "Disgrifiad (Cymraeg)",
+        "sort_order": "Trefn ddidoli",
+        "hierarchy": "Hierarchiaeth",
+        "notes_en": "Nodiadau (Saesneg)",
+        "notes_cy": "Nodiadau (Cymraeg)"
+      }
+    },
+    "measure_review": {
+      "heading": "Gwirio tabl mesur",
+      "explain": "Ychwanegwyd y tabl am-edrych mesur a lanlwythwyd i dabl mesur safonol. Efallai y bydd colofnau yn y tabl mesur hwn nad oeddent yn y tabl am-edrych mesur a lanlwythwyd.",
+      "showing": "Yn dangos sampl o {{rows}} o {{total}} rhes.",
+      "confirm": "Trwy barhau, rydych chi’n cadarnhau bod tabl y mesur yn gywir.",
+      "go_back": "Dewis tabl mesur gwahanol",
+      "column_headers": {
+        "fact_table": "Tabl Ffeithiau:",
+        "lookup_table": "Tabl Am-edrych:",
+        "description_en": "Disgrifiad (Saesneg)",
+        "description_cy": "Disgrifiad (Cymraeg)",
+        "description": "Disgrifiad",
+        "decimals": "Lleoedd degol",
+        "hierarchy": "Hierarchiaeth",
+        "language": "Iaith",
+        "reference": "Gwerth cyfeirio",
+        "sort": "Trefn ddidoli",
+        "sort_order": "Trefn ddidoli",
+        "notes": "Nodiadau",
+        "notes_en": "Nodiadau (Saesneg)",
+        "notes_cy": "Nodiadau (Cymraeg)",
+        "format": "Fformat",
+        "measure_type": "Math o werth"
+      },
+      "column_values": {
+        "null": "No",
+        "cy-gb": "Cymraeg",
+        "en-gb": "Saesneg",
+        "float": "Rhif pwynt arnawf",
+        "decimal": "Rhif degol",
+        "integer": "Rhif cyfan",
+        "long": "Rhif cyfan mawr",
+        "percentage": "Canran",
+        "string": "Testun plaen",
+        "text": "Testun plaen",
+        "date": "Dyddiad",
+        "datetime": "Dyddiad ac amser",
+        "time": "Amser"
+      }
+    },
+    "time_dimension_review": {
+      "heading": "Cadarnhau bod y dyddiadau yn gywir",
+      "unknown_name": "Dimensiwn Heb Enw",
+      "actions": "Gweithredoedd",
+      "showing": "Yn dangos sampl o {{rows}} o {{total}} rhes.",
+      "confirm": "Trwy barhau, rydych chi’n cadarnhau bod y dyddiadau’n gywir.",
+      "go_back": "Newid fformat y dyddiad",
+      "change_format": "Newid cynrychiolaeth y dyddiad",
+      "change_name": "Newid enw’r dimensiwn",
+      "change_measure_name": "Newid enw’r mesur",
+      "column_headers": {
+        "date_code": "Cod dyddiad",
+        "start_date": "Cychwyn",
+        "end_date": "Gorffen",
+        "date_type": "Math o ddyddiad",
+        "description": "Disgrifiad",
+        "description_en": "Disgrifiad (Saesneg)",
+        "description_cy": "Disgrifiad (Cymraeg)",
+        "descriptionen": "Disgrifiad (Saesneg)",
+        "descriptioncy": "Disgrifiad (Cymraeg)",
+        "descriptionenglish": "Disgrifiad (Saesneg)",
+        "descriptionwelsh": "Disgrifiad (Cymraeg)",
+        "descriptioncymraeg": "Disgrifiad (Cymraeg)",
+        "description_english": "Disgrifiad (Saesneg)",
+        "description_welsh": "Disgrifiad (Cymraeg)",
+        "description_cymraeg": "Disgrifiad (Cymraeg)",
+        "notes": "Nodiadau",
+        "notesen": "Nodiadau (Saesneg)",
+        "notescy": "Nodiadau (Cymraeg)",
+        "notesenglish": "Nodiadau (Saesneg)",
+        "noteswelsh": "Nodiadau (Cymraeg)",
+        "notescymraeg": "Nodiadau (Cymraeg)",
+        "notes_english": "Nodiadau (Saesneg)",
+        "notes_welsh": "Nodiadau (Cymraeg)",
+        "notes_cymraeg": "Nodiadau (Cymraeg)",
+        "language": "Iaith",
+        "lang": "Iaith",
+        "sortorder": "Trefn Ddidoli",
+        "sort": "Trefn Ddidoli",
+        "sort_order": "Trefn Ddidoli",
+        "hierarchy": "Hierarchiaeth"
+      },
+      "date_type": {
+        "calendar_year": "Blwyddyn galendr",
+        "calendar_quarter": "Chwarter calendr",
+        "calendar_month": "Mis calendr",
+        "financial_year": "Blwyddyn ariannol",
+        "financial_quarter": "Chwarter ariannol",
+        "financial_month": "Mis ariannol",
+        "academic_year": "Blwyddyn academaidd",
+        "academic_quarter": "Chwarter academaidd",
+        "academic_month": "Mis academaidd",
+        "higher_academic_year": "Blwyddyn Academaidd Addysg Uwch",
+        "higher_academic_quarter": "Chwarter Academaidd Addysg Uwch",
+        "higher_academic_month": "Mis Academaidd Addysg Uwch",
+        "tax_year": "Blwyddyn dreth",
+        "tax_quarter": "Chwarter treth",
+        "tax_month": "Mis treth",
+        "meteorological_year": "Blwyddyn feteorolegol",
+        "meteorological_quarter": "Chwarter meteorolegol",
+        "meteorological_month": "Mis meteorolegol",
+        "specific_day": "Pwynt penodol mewn amser"
+      }
+    },
+    "measure_preview": {
+      "heading": "Lanlwytho tabl am-edrych mesur"
+    },
+    "period-type-chooser": {
+      "heading": "Beth yw’r cyfnodau byrraf yn y dimensiwn?",
+      "subheading": "Dyddiadau",
+      "chooser": {
+        "years": "Blynyddoedd",
+        "quarters": "Chwarteri",
+        "months": "Misoedd"
+      }
+    },
+    "year_type": {
+      "heading": "Pa fath o flwyddyn y mae’r dimensiwn yn ei chynrychioli?",
+      "chooser": {
+        "calendar": "Calendr",
+        "calendar-hint": "1 Ionawr i 31 Rhagfyr",
+        "financial": "Ariannol",
+        "financial-hint": "1 Ebrill i 31 Mawrth",
+        "tax": "Treth",
+        "tax-hint": "6 Ebrill i 5 Ebrill",
+        "academic": "Academaidd",
+        "academic-hint": "1 Medi i 31 Awst",
+        "higher_academic": "Academaidd Addysg Uwch",
+        "higher_academic-hint": "1 Awst i 31 Gorffennaf",
+        "meteorological": "Meteorolegol",
+        "meteorological-hint": "1 Mawrth i 28 neu 29 Chwefror",
+        "rolling": "Arall",
+        "rolling-hint": "Unrhyw ddyddiad cychwyn blwyddyn arall",
+        "rolling-start-date": "Nodwch y dyddiad pan fo’r flwyddyn yn cychwyn",
+        "rolling-start-date-hint": "Er enghraifft, 01 06",
+        "day": "Diwrnod",
+        "month": "Mis"
+      }
+    },
+    "year_format": {
+      "heading": "Pa fformat a ddefnyddir ar gyfer blynyddoedd yn y dimensiwn?",
+      "example": "Er enghraifft, {{example}}"
+    },
+    "quarter_format": {
+      "heading": "Pa fformat a ddefnyddir ar gyfer chwarteri yn y dimensiwn?",
+      "heading-alt": "Pa fformat a ddefnyddir ar gyfer cyfansymiau chwarterol?",
+      "example": "Er enghraifft, {{example}}",
+      "fifth_quarter": "A ddefnyddir pumed chwarter i gynrychioli cyfansymiau blynyddol?",
+      "fifth_example": "Er enghraifft, 2024Ch5 i gynrychioli’r cyfanswm ar gyfer 2024",
+      "no_quarterly_totals": "Nid oes cyfansymiau chwarterol"
+    },
+    "month_format": {
+      "heading": "Pa fformat a ddefnyddir ar gyfer misoedd yn y dimensiwn?",
+      "example": "Er enghraifft, {{example}}"
+    },
+    "measure_match_failure": {
+      "heading": "Ni ellir cyfateb y tabl am-edrych mesur gyda’r tabl data",
+      "measure_subheading": "Mae codau cyfeirio yn y tabl am-edrych na ellir eu cyfateb",
+      "information": "{{failureCount, number}} achos o godau cyfeirio yn y tabl data na ellir eu canfod yn y tabl am-edrych.",
+      "things_to_check": "Dylech wirio eich bod wedi dewis y tabl data a’r tabl am-edrych mesur cywir a bod y ddau ohonynt:",
+      "formatting": "yn cynnwys y codau cyfeirio cywir",
+      "choices": "heb fod yn cynnwys unrhyw fylchau gwag ar ôl unrhyw werthoedd",
+      "upload_different_measure": "Lanlwytho tabl am-edrych mesur gwahanol neu wedi’i gywiro"
+    },
+    "dimension_match_failure": {
+      "lookup_heading": "Ni ellir cyfateb data y tabl am-edrych gyda’r tabl data",
+      "heading": "Ni ellir cyfateb y data cyfeirio gyda’r tabl data",
+      "lookup_information": "{{failureCount, number}} achos o godau cyfeirio yn y tabl data na ellir eu canfod yn y tabl am-edrych a lanlwythwyd.",
+      "you_should_check": "Dylech wirio eich bod wedi dewis y tabl data a’r tabl am-edrych cywir a bod y ddau ohonynt:",
+      "ref_information": "{{failureCount, number}} achos o godau cyfeirio yn y tabl data nad oedd modd eu canfod yn y data cyfeirio safonol a ddewiswyd.",
+      "you_should_check_ref": "Dylech wirio eich bod wedi dewis y data cyfeirio a’r tabl data cywir. Dylech wirio hefyd bod y tabl data:",
+      "formatting": "yn cynnwys y codau cyfeirio cywir",
+      "empty_rows": null,
+      "choices": "heb fod yn cynnwys unrhyw fylchau gwag ar ôl unrhyw werthoedd",
+      "ref_formatting": "yn cynnwys y codau cyfeirio cywir",
+      "ref_choices": "heb fod yn cynnwys unrhyw fylchau gwag ar ôl unrhyw werthoedd",
+      "fact_table_subheading": "Mae codau cyfeirio yn y tabl data na ellir eu cyfateb",
+      "actions": "Gweithredoedd",
+      "upload_different_file": "Lanlwytho tabl data gwahanol neu wedi’i gywiro",
+      "upload_different_file_warning": "Rhybudd: Bydd hyn yn gwaredu’r holl ddata cyfeirio o bob dimensiwn",
+      "try_different_format": "Dewis data cyfeirio gwahanol",
+      "try_different_lookup": "Lanlwytho tabl am-edrych gwahanol neu wedi’i gywiro",
+      "no_matches": "Nid oedd unrhyw rai o’r dyddiadau yn cyfateb â’r fformat a ddarparwyd",
+      "missing_data_table_values": "Codau cyfeirio yn y tabl data na ellir eu cyfateb",
+      "missing_lookup_table_values": "Codau cyfeirio yn y tabl am-edrych na ellir eu cyfateb"
+    },
+    "period_match_failure": {
+      "heading": "Ni ellir cyfateb fformat y dyddiad gyda’r dimensiwn",
+      "information": "{{failureCount, number}} achos o godau dyddiadau yn y dimensiwn heb fod yn cyfateb â’r fformat dyddiadau a nodwyd gennych. Dylech wirio:",
+      "formatting": "bod pob cod dyddiad yn y dimensiwn yn gywir ac nad ydynt yn cynnwys unrhyw fylchau gwag",
+      "choices": "eich bod wedi nodi’r fformat dyddiad cywir",
+      "supplied_format": "Fformat dyddiad a nodwyd:",
+      "year_format": "Blynyddoedd: {{format}}",
+      "quarter_format": "Chwarteri: {{format}}",
+      "month_format": "Misoedd: {{format}}",
+      "date_format": "Dyddiad: {{format}}",
+      "subheading": "Codau dyddiad yn y tabl data na ellir eu cyfateb",
+      "fact_table_subheading": "Codau cyfeirio yn y tabl data na ellir eu cyfateb",
+      "actions": "Gweithredoedd",
+      "upload_different_file": "Lanlwytho tabl data gwahanol neu wedi’i gywiro",
+      "upload_different_file_warning": "Rhybudd: Bydd hyn yn gwaredu pob data cyfeirio o bob dimensiwn",
+      "try_different_format": "Nodi fformat dyddiad gwahanol",
+      "no_matches": "Nid oedd unrhyw ddyddiad yn cyfateb â’r fformat a roddwyd"
+    },
+    "group": {
+      "heading": "Pa grŵp ddylai’r set ddata hon berthyn iddo?",
+      "form": {
+        "group_id": {
+          "error": {
+            "invalid": "Dewiswch ba grŵp y dylai’r set ddata hon berthyn iddo",
+            "missing": "Dewiswch ba grŵp y dylai’r set ddata hon berthyn iddo"
+          }
+        }
+      }
+    },
+    "title": {
+      "heading": "Beth yw teitl y set ddata hon?",
+      "appear": "Hwn yw’r teitl a fydd yn ymddangos ar wefan StatsCymru",
+      "descriptive": "Dylai fod yn fyr, yn ddisgrifiadol ac yn unigryw",
+      "form": {
+        "title": {
+          "hint": "Dylid nodi hyn yn yr iaith yr ydych chi’n gweld y gwasanaeth hwn.",
+          "error": {
+            "missing": "Nodwch deitl y set ddata hon",
+            "too_long": "Rhaid i deitl y set ddata hon gynnwys 1,000 nod neu lai",
+            "too_short": "Rhaid i deitl y set ddata hon gynnwys 3 nod neu fwy",
+            "unique": "Mae’r teitl a nodwyd yn cael ei ddefnyddio yn barod ar gyfer set ddata a gyhoeddwyd. Nodwch deitl unigryw ar gyfer y set ddata hon."
+          }
+        },
+        "group_id": {
+          "error": {
+            "missing": "Ni ddewiswyd grŵp ar gyfer y set ddata hon. Mae angen i chi greu’r set ddata hon eto o’r rhestr setiau data."
+          }
+        }
+      }
+    },
+    "summary": {
+      "heading": "Beth yw’r crynodeb o’r set ddata hon a’i newidynnau?",
+      "explain": "Mewn brawddegau byr a syml:",
+      "explain_1": "esboniwch gynnwys y set ddata hon a’r hyn y mae’n ei ddangos",
+      "explain_2": "diffiniwch a disgrifiwch y newidynnau (dimensiynau) a ddefnyddiwyd",
+      "language": "Dylid nodi hyn yn yr iaith yr ydych chi’n gweld y gwasanaeth hwn.",
+      "form": {
+        "description": {
+          "error": {
+            "missing": "Nodwch y crynodeb o’r set ddata hon a’i newidynnau"
+          }
+        }
+      }
+    },
+    "collection": {
+      "heading": "Sut oedd y data wedi cael ei gasglu neu ei gyfrifo?",
+      "explain": "Mewn brawddegau syml a byr, esboniwch naill ai:",
+      "explain_1": "y fethodoleg a ddefnyddiwyd i gasglu’r data",
+      "explain_2": "y fethodoleg a ddefnyddiwyd i gyfrifo’r data",
+      "explain_3": "y ddau uchod",
+      "language": "Dylid nodi hyn yn yr iaith yr ydych chi’n gweld y gwasanaeth hwn.",
+      "form": {
+        "collection": {
+          "error": {
+            "missing": "Nodwch sut oedd y data wedi cael ei gasglu neu ei gyfrifo"
+          }
+        }
+      }
+    },
+    "quality": {
+      "heading": "Beth yw ansawdd ystadegol y set ddata hon?",
+      "explain": "Mewn brawddegau syml a byr, esboniwch unrhyw faterion sy’n cael effaith arwyddocaol ar y data. Pan fo hynny’n berthnasol, ceisiwch gynnwys unrhyw:",
+      "explain_1": "fesurau ansicrwydd meintiol",
+      "explain_2": "effaith unrhyw ffynonellau data neu dechnegau dadansoddi a ddefnyddiwyd",
+      "explain_3": "esboniadau sy’n angenrheidiol er mwyn egluro unrhyw godau nodiadau gwerthoedd data a ddefnyddiwyd",
+      "explain_4": "crynodeb lefel uchel o’r adroddiad ansawdd ystadegol, os yw ar gael",
+      "language": "Dylid nodi hyn yn yr iaith yr ydych chi’n gweld y gwasanaeth hwn.",
+      "form": {
+        "quality": {
+          "error": {
+            "missing": "Nodwch ansawdd ystadegol y set ddata hon"
+          }
+        },
+        "rounding_applied": {
+          "heading": "A yw’r gwerthoedd data wedi cael eu talgrynnu?",
+          "options": {
+            "yes": {
+              "label": "Ydynt",
+              "note": "Mewn brawddegau syml a byr, esboniwch pa waith talgrynnu a wnaethpwyd."
+            },
+            "no": {
+              "label": "Nac ydynt"
+            }
+          },
+          "error": {
+            "missing": "Nodwch a oes unrhyw rai o’r gwerthoedd data wedi cael eu talgrynnu"
+          }
+        },
+        "rounding_description": {
+          "label": "Mewn brawddegau syml a byr, esboniwch pa waith talgrynnu a wnaethpwyd",
+          "error": {
+            "missing": "Nodwch pa waith talgrynnu a wnaethpwyd i’r gwerthoedd data"
+          }
+        }
+      }
+    },
+    "update_frequency": {
+      "heading": "A fydd y set ddata hon yn cael ei diweddaru neu’n cael ei disodli yn y dyfodol?",
+      "form": {
+        "update_type": {
+          "options": {
+            "update": {
+              "label": "Disgwylir diweddariad"
+            },
+            "replacement": {
+              "label": "Ni ddisgwylir i’r set ddata hon gael ei diweddaru, ond disgwylir iddi gael ei disodli yn y dyfodol"
+            },
+            "none": {
+              "label": "Ni ddisgwylir i’r set ddata hon gael ei diweddaru na’i disodli yn y dyfodol"
+            }
+          },
+          "error": "Nodwch a fydd y set ddata hon yn cael ei diweddaru neu ei disodli yn y dyfodol"
+        },
+        "date": {
+          "label": "Nodwch y dyddiad pan ddisgwylir y diweddariad nesaf",
+          "hint": "Er enghraifft, {{example}}. Os nad ydych chi’n gwybod yr union ddyddiad, rhaid i chi nodi blwyddyn o leiaf.",
+          "error": {
+            "missing": "Nodwch y dyddiad pan ddisgwylir y diweddariad nesaf",
+            "invalid": "Rhaid i’r dyddiad pan ddisgwylir y diweddariad nesaf fod yn ddyddiad go iawn yn y dyfodol"
+          }
+        },
+        "day": {
+          "label": "Diwrnod",
+          "error": "Rhaid i'r diwrnod fod yn ddiwrnod dilys o'r mis"
+        },
+        "month": {
+          "label": "Mis",
+          "error": "Rhaid i'r mis fod yn fis dilys"
+        },
+        "year": {
+          "label": "Blwyddyn",
+          "error": "Rhaid i’r dyddiad pan ddisgwylir y diweddariad nesaf gynnwys blwyddyn"
+        }
+      }
+    },
+    "related": {
+      "add": {
+        "heading": "Ychwanegu dolen i adroddiad",
+        "explain": "Gallai hyn gynnwys adroddiadau ar gyfer:",
+        "explain_1": "Ystadegau ac ymchwil LLYW.CYMRU",
+        "explain_2": "ansawdd ystadegol",
+        "explain_3": "gwaith cysylltiedig arall",
+        "form": {
+          "link_url": {
+            "label": "URL Dolen",
+            "hint": "Dylai hwn gychwyn gyda 'https://' neu 'http://'",
+            "error": {
+              "missing": "Nodwch URL y ddolen i adroddiad cysylltiedig",
+              "invalid": "Nodwch URL y ddolen yn y fformat cywir"
+            }
+          },
+          "link_label": {
+            "label": "Testun y ddolen i ymddangos ar y dudalen we",
+            "hint": "Dylid nodi hyn yn yr iaith yr ydych chi’n gweld y gwasanaeth hwn.",
+            "error": {
+              "missing": "Nodwch destun y ddolen i ymddangos ar y dudalen we ar gyfer adroddiad cysylltiedig"
+            }
+          }
+        }
+      },
+      "list": {
+        "heading": "Dolenni adroddiad wedi’u hychwanegu",
+        "table": {
+          "link": "Dolen adroddiad",
+          "action_header": "Gweithredu",
+          "action_edit": "Newid",
+          "action_delete": "Gwaredu"
+        },
+        "not_translated": "Heb ei gyfieithu eto",
+        "form": {
+          "add_another": {
+            "heading": "A oes angen i chi ychwanegu dolen i adroddiad arall?",
+            "options": {
+              "yes": {
+                "label": "Oes"
+              },
+              "no": {
+                "label": "Nac oes"
+              }
+            },
+            "error": {
+              "missing": "Dewiswch oes os bydd angen i chi ychwanegu dolen i adroddiad arall"
+            }
+          }
+        }
+      }
+    },
+    "providers": {
+      "add": {
+        "heading": "Ychwanegu darparwr data",
+        "explain": "Os nad ydych chi’n gallu gweld y darparwr data yn y rhestr, gallwch <a class=\"govuk-link\" href=\"{{request_data_provider_url}}\">ofyn bod darparwr data yn cael ei ychwanegu</a>.",
+        "form": {
+          "provider": {
+            "hint": "Dechrau teipio neu ddewis o’r rhestr",
+            "error": {
+              "missing": "Dewis darparwr data o’r rhestr darparwyr data"
+            }
+          }
+        }
+      },
+      "add_source": {
+        "heading": "Ychwanegu ffynhonnell data o’r darparwr data a ddewiswyd",
+        "selected_provider": "Darparwr data a ddewiswyd",
+        "form": {
+          "has_source": {
+            "options": {
+              "yes": {
+                "label": "Dewis ffynhonnell"
+              },
+              "no": {
+                "label": "Dim ffynhonnell benodol gan y darparwr data"
+              }
+            },
+            "error": {
+              "missing": "Dewis ffynhonnell neu nodi nad oes ffynhonnell benodol gan y darparwr data"
+            }
+          },
+          "source": {
+            "note": "Os na allwch weld y ffynhonnell yn y rhestr, gallwch <a class=\"govuk-link\" href=\"{{request_data_source_url}}\">ofyn bod ffynhonnell data yn cael ei hychwanegu</a>.",
+            "hint": "Dechrau teipio neu ddewis o’r rhestr",
+            "error": {
+              "missing": "Dewis ffynhonnell o’r rhestr ffynonellau ar gyfer y darparwr data a ddewiswyd"
+            }
+          }
+        }
+      },
+      "list": {
+        "heading": "Ychwanegwyd ffynonellau",
+        "table": {
+          "provider": "Darparwr",
+          "source": "Ffynhonnell",
+          "action_header": "Gweithredu",
+          "action_edit": "Newid",
+          "action_delete": "Gwaredu",
+          "no_source": "Dim ffynhonnell benodol gan y darparwr data"
+        },
+        "form": {
+          "add_another": {
+            "heading": "A oes angen i chi ychwanegu ffynhonnell arall?",
+            "options": {
+              "yes": {
+                "label": "Oes"
+              },
+              "no": {
+                "label": "Nac oes"
+              }
+            },
+            "error": {
+              "missing": "Dewiswch oes os bydd angen i chi ychwanegu ffynhonnell arall"
+            }
+          }
+        }
+      }
+    },
+    "designation": {
+      "heading": "Sut caiff y set ddata hon ei dynodi?",
+      "form": {
+        "designation": {
+          "options": {
+            "official": {
+              "label": "Ystadegau swyddogol"
+            },
+            "accredited": {
+              "label": "Ystadegau swyddogol achrededig"
+            },
+            "in_development": {
+              "label": "Ystadegau swyddogol sy’n cael eu datblygu"
+            },
+            "management": {
+              "label": "Gwybodaeth reoli"
+            },
+            "none": {
+              "label": "Dim dynodiad"
+            }
+          },
+          "error": {
+            "missing": "Dewiswch sut caiff y set ddata hon ei dynodi"
+          }
+        }
+      }
+    },
+    "topics": {
+      "heading": "Pa bynciau sy’n berthnasol i’r set ddata hon?",
+      "form": {
+        "topics": {
+          "error": {
+            "missing": "Dewiswch pa bynciau sy’n berthnasol i’r set ddata hon"
+          }
+        }
+      }
+    },
+    "schedule": {
+      "heading": "Pryd ddylid cyhoeddi’r set ddata hon?",
+      "form": {
+        "date": {
+          "label": "Dyddiad",
+          "hint": "Er enghraifft, 10 05 2024",
+          "error": {
+            "invalid": "Rhaid i’r dyddiad pan ddylid cyhoeddi’r set ddata hon fod yn ddyddiad go iawn",
+            "past": "Rhaid i’r dyddiad pan ddylid cyhoeddi’r set ddata hon fod yn y dyfodol"
+          }
+        },
+        "day": {
+          "label": "Diwrnod",
+          "error": "Rhaid i’r dyddiad pan ddylid cyhoeddi’r set ddata hon gynnwys diwrnod"
+        },
+        "month": {
+          "label": "Mis",
+          "error": "Rhaid i’r dyddiad pan ddylid cyhoeddi’r set ddata hon gynnwys mis"
+        },
+        "year": {
+          "label": "Blwyddyn",
+          "error": "Rhaid i’r dyddiad pan ddylid cyhoeddi’r set ddata hon gynnwys blwyddyn"
+        },
+        "time": {
+          "label": "Amser",
+          "hint": "Yr amser diofyn hwn fydd 09:30, yr amser lleol yn y DU. Dim ond os bydd angen amser cyhoeddi gwahanol y dylid newid hwn. Defnyddiwch fformat cloc 24 awr, er enghraifft 15:00.",
+          "error": {
+            "invalid": "Rhaid i’r amser pan ddylid cyhoeddi’r set ddata hon fod yn amser go iawn"
+          }
+        },
+        "hour": {
+          "label": "Awr",
+          "error": "Rhaid i’r amser pan ddylid cyhoeddi’r set ddata hon gynnwys awr"
+        },
+        "minute": {
+          "label": "Munud",
+          "error": "Rhaid i’r amser pan ddylid cyhoeddi’r set ddata hon gynnwys munud"
+        }
+      },
+      "error": {
+        "saving": "Nid oedd modd cadw’r dyddiad cyhoeddi. Rhowch gynnig arall yn nes ymlaen."
+      }
+    },
+    "upload": {
+      "title": "Lanlwytho’r tabl data",
+      "lookup_heading": "Lanlwytho tabl am-edrych",
+      "measure_heading": "Lanlwytho tabl mesur",
+      "form": {
+        "file": {
+          "label": "Dylai’r ffeil fod mewn fformat CSV, JSON neu Parquet"
+        }
+      },
+      "uploading": "Mae eich ffeil yn lanlwytho. Gallai hyn gymryd sawl munud, gan ddibynnu ar faint eich ffeil.",
+      "noscript": "Gallai’r broses lanlwytho gymryd sawl munud, gan ddibynnu ar faint eich ffeil.",
+      "buttons": {
+        "upload": "Parhau"
+      },
+      "errors": {
+        "missing": "Dewis tabl data",
+        "api": "Nid oedd modd lanlwytho’r ffeil a ddewiswyd. Rhowch gynnig arall.",
+        "infected": "Mae’r ffeil a ddewiswyd wedi’i heintio â feirws. Rhowch gynnig arall gyda ffeil wahanol."
+      }
+    },
+    "preview": {
+      "heading": "Gwirio’r tabl data",
+      "heading_summary": "Crynodeb o’r tabl data",
+      "upload_has": "Mae eich lanlwythiad yn cynnwys:",
+      "columns": "{{count}} colofn",
+      "columns_other": "{{count}} colofn",
+      "rows": "{{count}} rhes",
+      "rows_other": "{{count}} rhes",
+      "row_number": "Rhes",
+      "preview_summary": "Mae $t(publish.preview.columns, {\"count\": {{cols}} }) a $t(publish.preview.rows, {\"count\": {{rows}} }) yn eich lanlwythiad.",
+      "columns_rows": "$t(publish.preview.columns, {\"count\": {{cols}} }) a $t(publish.preview.rows, {\"count\": {{rows}} })",
+      "upload_summary": "Mae $t(publish.preview.columns, {\"count\": {{cols}} }) a $t(publish.preview.rows, {\"count\": {{rows}} }) yn y tabl data. Mae $t(publish.preview.columns, {\"count\": {{ignored}} }) yn y ffeil a lanlwythwyd wedi cael eu hanwybyddu.",
+      "showing_rows": "Yn dangos {{start}} i {{end}} o {{total}} rhes",
+      "unnamed_column": "colofn {{colNum}}",
+      "confirm_correct": "Trwy barhau, rydych chi’n cadarnhau bod y tabl data yn gywir.",
+      "revisit_question": "Pa ddiweddariad i'r tabl data y mae angen i chi ei wneud?",
+      "upload_different": "Lanlwytho tabl data gwahanol",
+      "upload_different_hint": "Rhybudd: Bydd hyn yn gwaredu'r holl ddata cyfeirio o bob dimensiwn",
+      "change_source": "Newid y diffiniad o'r hyn sydd ym mhob colofn o'r tabl data",
+      "change_source_hint": "Rhybudd: Bydd hyn yn gwaredu'r holl ddata cyfeirio o bob dimensiwn",
+      "source_type": {
+        "data_values": "Gwerthoedd data",
+        "note_codes": "Codau nodiadau",
+        "measure": "Mathau data neu fesur",
+        "dimension": "Dimensiwn",
+        "time": "Dimensiwn sy'n cynnwys dyddiadau",
+        "ignore": "Gellir anwybyddu'r golofn hon",
+        "unknown": "Anhysbys"
+      },
+      "buttons": {
+        "choose_different": "Dewiswch dabl data gwahanol"
+      },
+      "no_data_table": "Ni allwch ragweld y set ddata hon nes eich bod wedi lanlwytho tabl data"
+    },
+    "sources": {
+      "heading": "Beth mae pob colofn yn y tabl data yn ei gynnwys?",
+      "types": {
+        "data_values": "Gwerthoedd data",
+        "note_codes": "Codau nodiadau",
+        "measure": "Mathau data neu fesur",
+        "dimension": "Dimensiwn",
+        "time": "Dimensiwn sy'n cynnwys dyddiadau",
+        "ignore": "Gellir anwybyddu'r golofn hon",
+        "unknown": "Dewis"
+      },
+      "errors": {
+        "dimension": {
+          "invalid": "Dylai fod o leiaf un golofn yn y tabl data ar gyfer dimensiwn"
+        },
+        "measure": {
+          "invalid": "Dylai fod un golofn yn y tabl data ar gyfer mathau data neu fesur"
+        },
+        "data_values": {
+          "invalid": "Dylai fod un golofn yn y tabl data ar gyfer gwerthoedd data"
+        },
+        "note_codes": {
+          "invalid": "Dylai fod un golofn yn y tabl data ar gyfer codau nodiadau"
+        },
+        "unknown": {
+          "invalid": "Dewis yr hyn y mae pob colofn yn y tabl data yn ei gynnwys"
+        },
+        "check": "Gwirio eich bod wedi dewis y dewisiadau cywir neu wirio bod y tabl data yn gywir",
+        "api": "Nid oedd modd creu dimensiynau. Gwirio eich bod wedi dewis y dewisiadau cywir neu wirio bod y tabl data yn gywir."
+      }
+    },
+    "tasklist": {
+      "subheading": "Rhestr tasgau set ddata",
+      "no_title": "Dim teitl ar gael",
+      "overview": "Trosolwg o set ddata",
+      "preview": "Rhagolwg (yn agor mewn tab newydd)",
+      "open_developer_view": "Golwg y datblygwr (yn agor mewn tab newydd)",
+      "rebuild_cube": "Ailadeiladu ciwb",
+      "delete": {
+        "dataset": "Dileu'r set ddata hon",
+        "update": "Dileu'r diweddariad hwn"
+      },
+      "status": {
+        "cannot_start": "Ni ellir cychwyn eto",
+        "available": "Ar gael",
+        "completed": "Wedi'i gwblhau",
+        "not_required": "Nid yw'n ofynnol",
+        "not_started": "Heb gychwyn eto",
+        "incomplete": "Anghyflawn",
+        "unchanged": "Heb newid",
+        "updated": "Diweddarwyd"
+      },
+      "data": {
+        "subheading": "Data",
+        "datatable": "Tabl data"
+      },
+      "metadata": {
+        "subheading": "Metadata",
+        "title": "Teitl",
+        "summary": "Crynodeb o'r set ddata a newidynnau",
+        "data_collection": "Cyfrifo neu gasglu data",
+        "statistical_quality": "Ansawdd ystadegol",
+        "data_sources": "Ffynonellau data",
+        "related_reports": "Adroddiadau cysylltiedig",
+        "update_frequency": "Os caiff y set ddata hon ei diweddaru neu ei disodli yn y dyfodol",
+        "designation": "Dynodiad",
+        "relevant_topics": "Pynciau perthnasol",
+        "update_reason": "Rheswm y diweddariad"
+      },
+      "translation": {
+        "subheading": "Cyfieithu",
+        "export": "Allgludo meysydd testun i'w cyfieithu",
+        "import": "Mewngludo cyfieithiadau"
+      },
+      "publishing": {
+        "subheading": "Cyhoeddi",
+        "when": "Pryd y dylid cyhoeddi'r set ddata hon",
+        "when_update": "Pryd y dylid cyhoeddi'r diweddariad hwn"
+      },
+      "submit": {
+        "subheading": "Trwy barhau, rydych chi’n cadarnhau bod yr holl ddata a'r metadata wedi cael ei wirio a'i fod yn gywir.",
+        "button": "Cyflwyno i'w gymeradwyo",
+        "success": "Cyflwynwyd y set ddata i'w chymeradwyo"
+      }
+    },
+    "point_in_time": {
+      "heading": "Pa fformat dyddiad a ddefnyddir?",
+      "example": "Er enghraifft: {{example}}"
+    },
+    "overview": {
+      "subheading": "Trosolwg o'r set ddata",
+      "publish": {
+        "requested": {
+          "publish_at": "Dyddiad cyhoeddi arfaethedig: <strong>{{publishAt}}</strong>",
+          "requested_by": "Cais i'w chyhoeddi gan: <strong>{{userName}}</strong>"
+        },
+        "scheduled": {
+          "publish_at": "Cyhoeddi wedi'i drefnu: <strong>{{publishAt}}</strong>"
+        },
+        "rejected": {
+          "summary": "Ni chymeradwywyd y set ddata i'w chyhoeddi gan bod angen trwsio materion ynddi:"
+        }
+      },
+      "unpublish": {
+        "requested": {
+          "summary": "Gwnaethpwyd cais i ddatgyhoeddi’r set ddata am y rheswm canlynol:",
+          "requested_by": "Gwnaethpwyd y cais datgyhoeddi gan:  <strong>{{userName}}</strong>"
+        }
+      },
+      "archive": {
+        "requested": {
+          "summary": "Gwnaethpwyd cais i archifo’r set ddata am y rheswm canlynol:",
+          "requested_by": "Gwnaethpwyd y cais archifo gan:  <strong>{{userName}}</strong>",
+          "replacement_dataset": "Set ddata newydd yn ei lle: <a class=\"govuk-link\" href=\"{{url}}\">{{title}}</a>",
+          "auto_redirect": "Bydd ymwelwyr yn cael eu hailgyfeirio’n awtomatig i’r set ddata newydd yn ei lle"
+        }
+      },
+      "unarchive": {
+        "requested": {
+          "summary": "Gwnaethpwyd cais i ddadarchifo’r set ddata am y rheswm canlynol:",
+          "requested_by": "Gwnaethpwyd y cais i ddadarchifo gan:  <strong>{{userName}}</strong>"
+        }
+      },
+      "tabs": {
+        "actions": "Gweithredoedd",
+        "history": "Hanes"
+      },
+      "actions": {
+        "view_published_dataset": "Gweld y set data a gyhoeddwyd (yn agor mewn tab newydd)",
+        "update_dataset": "Diweddau'r set ddata hon",
+        "unpublish_dataset": "Datgyhoeddi set ddata dros dro",
+        "archive_dataset": "Labelu set ddata fel un wedi'i harchifo",
+        "unarchive_dataset": "Dadarchifo set ddata",
+        "withdraw_first_revision": "Newid y set ddata cyn ei chyhoeddi",
+        "withdraw_update_revision": "Newid y diweddariad cyn ei gyhoeddi",
+        "continue_update": "Parhau gyda'r diweddariad",
+        "continue": "Parhau i greu set ddata",
+        "update_and_republish": "Diweddaru'r set ddata hon",
+        "preview": "Gweld rhagolwg o'r set ddata (yn agor mewn tab newydd)",
+        "move": "Symud y set ddata i grŵp arall"
+      },
+      "history": {
+        "table": {
+          "created_at": "Dyddiad",
+          "action": "Gweithredu",
+          "user": "Defnyddiwr",
+          "comment": "Sylwadau"
+        },
+        "event": {
+          "dataset": {
+            "insert": "Dyddiad creu y set ddata yn y lle cyntaf",
+            "publish": "Dyddiad cyhoeddi cyntaf y set ddata"
+          },
+          "revision": {
+            "insert": "Diweddariad wedi cychwyn",
+            "publish": "Diweddariad wedi'i gyhoeddi"
+          },
+          "task": {
+            "publish": {
+              "requested": "Cyflwynwyd y set ddata i'w chymeradwyo",
+              "update_requested": "Cyflwynwyd y diweddariad i'w gymeradwyo",
+              "withdrawn": "Cychwynnwyd y newid i'r set ddata",
+              "update_withdrawn": "Cychwynnwyd y newid i'r diweddariad",
+              "rejected": "Gwrthodwyd y set ddata i'w chyhoeddi",
+              "update_rejected": "Gwrthodwyd y diweddariad i'w gyhoeddi",
+              "approved": "Cymeradwywyd y set ddata i'w chyhoeddi",
+              "update_approved": "Cymeradwywyd y diweddariad i'w gyhoeddi"
+            },
+            "unpublish": {
+              "requested": "Gwnaethpwyd cais i ddatgyhoeddi’r set data",
+              "rejected": "Gwrthodwyd y cais i ddatgyhoeddi’r set ddata",
+              "approved": "Cymeradwywyd y cais i ddatgyhoeddi’r set ddata"
+            },
+            "archive": {
+              "requested": "Gwnaethpwyd cais i archifo’r set ddata",
+              "rejected": "Gwrthodwyd y cais i archifo’r set ddata",
+              "approved": "Cymeradwywyd y cais i archifo’r set ddata"
+            },
+            "unarchive": {
+              "requested": "Gwnaethpwyd cais i ddadarchifo’r set ddata",
+              "rejected": "Gwrthodwyd y cais i ddadarchifo’r set ddata",
+              "approved": "Cymeradwywyd y cais i ddadarchifo’r set ddata"
+            }
+          },
+          "created_by": {
+            "system": "System"
+          }
+        }
+      },
+      "buttons": {
+        "respond_publish_request": "Ymateb i gais i gyhoeddi",
+        "respond_unpublish_request": "Ymateb i gais i ddatgyhoeddi",
+        "respond_archive_request": "Ymateb i gais i archifo",
+        "respond_unarchive_request": "Ymateb i gais i ddadarchifo",
+        "fix": "Trwsio materion gyda'r set ddata"
+      },
+      "error": {
+        "withdraw": "Nid oedd modd tynnu'r cais yn ôl i gyhoeddi'r set ddata.  Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth."
+      }
+    },
+    "update_type": {
+      "heading": "Pa ddiweddariad i'r tabl data y mae angen i chi ei wneud?",
+      "add": "Ychwanegu data newydd yn unig",
+      "add_revise": "Ychwanegu data newydd a diwygio data presennol",
+      "revise": "Diwygio data presennol yn unig",
+      "replace_all": "Disodli'r holl ddata presennol",
+      "correction": "Newid y data sy'n bodoli eisoes heb drin y codau nodiadau mewn ffordd awtomatig",
+      "errors": {
+        "missing": "Dewis y diweddariad i'r tabl data y mae angen i chi ei wneud"
+      }
+    },
+    "move_group": {
+      "heading": "Pa grŵp yr ydych chi'n dymuno symud y set ddata hon iddo?",
+      "success": "Symudwyd y set ddata i {{groupName}}"
+    },
+    "task": {
+      "action": {
+        "dataset_title": "Teitl y set ddata: <strong>{{title}}</strong>",
+        "unpublish": {
+          "form": {
+            "reason": {
+              "label": "Pam ddylid datgyhoeddi’r set ddata hon dros dro?",
+              "error": {
+                "missing": "Nodwch pam y dylid datgyhoeddi’r set ddata hon dros dro"
+              }
+            }
+          },
+          "success": "Gwnaethpwyd cais i ddatgyhoeddi’r set ddata",
+          "error": "Nid oedd modd datgyhoeddi’r set ddata.  Rhowch gynnig arall yn nes ymlaen neu cysylltwch â’r tîm cymorth."
+        },
+        "archive": {
+          "form": {
+            "reason": {
+              "label": "Pam ddylid rhoi label wedi’i harchifo i’r set ddata hon?",
+              "error": {
+                "missing": "Nodwch pam y dylid rhoi label wedi’i harchifo i’r set ddata hon"
+              }
+            },
+            "replacement_dataset": {
+              "label": "Set ddata newydd yn ei lle (dewisol)",
+              "hint": "Os yw’r set ddata hon yn cael ei disodli, dewiswch y set ddata dilynol o’r rhestr isod",
+              "error": {
+                "missing_for_redirect": "Dewiswch set ddata newydd yn ei lle i alluogi ailgyfeirio awtomatig"
+              }
+            },
+            "auto_redirect": {
+              "label": "Ailgyfeirio ymwelwyr yn awtomatig i’r set ddata newydd yn ei lle"
+            }
+          },
+          "success": "Gwnaethpwyd cais i archifo’r set ddata",
+          "error": "Nid oedd modd archifo’r set ddata.  Rhowch gynnig arall yn nes ymlaen neu cysylltwch â’r tîm cymorth."
+        },
+        "unarchive": {
+          "form": {
+            "reason": {
+              "label": "Pam ddylid dadarchifo’r set ddata hon?",
+              "error": {
+                "missing": "Nodwch pam ddylid dadarchifo’r set ddata hon"
+              }
+            }
+          },
+          "success": "Gwnaethpwyd cais i ddadarchifo’r set ddata",
+          "error": "Nid oedd modd dadarchifo’r set ddata.  Rhowch gynnig arall yn nes ymlaen neu cysylltwch â’r tîm cymorth."
+        }
+      },
+      "decision": {
+        "dataset_title": "Teitl y set ddata:  <strong>{{title}}</strong>",
+        "publish": {
+          "requested": {
+            "heading": "A ydych chi'n cymeradwyo'r set ddata hon i'w chyhoeddi?",
+            "form": {
+              "decision": {
+                "options": {
+                  "yes": {
+                    "label": "Ydw"
+                  },
+                  "no": {
+                    "label": "Nac ydw"
+                  }
+                },
+                "error": {
+                  "missing": "Dewiswch ydw os ydych chi'n cymeradwyo'r set dda hon i'w chyhoeddi"
+                }
+              },
+              "reason": {
+                "label": "Nodi'r rheswm a'r camau gofynnol",
+                "error": {
+                  "missing": "Nodwch pam nad ydych chi'n cymeradwyo'r set ddata hon i'w chyhoeddi a'r camau gofynnol"
+                }
+              }
+            }
+          },
+          "flash": {
+            "approve": "Cymeradwywyd y set ddata i'w chyhoeddi",
+            "reject": "Ni chymeradwywyd y set ddata i'w chyhoeddi"
+          }
+        },
+        "unpublish": {
+          "requested": {
+            "heading": "A ydych chi’n cymeradwyo’r cam o ddatgyhoeddi’r set ddata hon?",
+            "form": {
+              "decision": {
+                "options": {
+                  "yes": {
+                    "label": "Ydw"
+                  },
+                  "no": {
+                    "label": "Nac ydw"
+                  }
+                },
+                "error": {
+                  "missing": "Dewiswch ydw os ydych chi’n cymeradwyo’r cam o ddatgyhoeddi’r set ddata hon"
+                }
+              },
+              "reason": {
+                "label": "Nodwch y rheswm a’r camau gofynnol",
+                "error": {
+                  "missing": "Nodwch pam nad ydych chi’n cymeradwyo’r cam o ddatgyhoeddi’r set ddata hon a’r camau gofynnol"
+                }
+              }
+            }
+          },
+          "flash": {
+            "approve": "Cymeradwywyd y cais i ddatgyhoeddi’r set ddata",
+            "reject": "Ni chymeradwywyd y cam o ddatgyhoeddi’r set ddata"
+          }
+        },
+        "archive": {
+          "requested": {
+            "heading": "A ydych chi’n cymeradwyo’r cam o archifo’r set ddata hon?",
+            "form": {
+              "decision": {
+                "options": {
+                  "yes": {
+                    "label": "Ydw"
+                  },
+                  "no": {
+                    "label": "Nac ydw"
+                  }
+                },
+                "error": {
+                  "missing": "Dewiswch ydw os ydych chi’n cymeradwyo’r cam o archifo’r set ddata hon"
+                }
+              },
+              "reason": {
+                "label": "Nodwch y rheswm a’r camau gofynnol",
+                "error": {
+                  "missing": "Nodwch pam nad ydych chi’n cymeradwyo’r cam o archifo’r set ddata hon a’r camau gofynnol"
+                }
+              }
+            }
+          },
+          "flash": {
+            "approve": "Cymeradwywyd y cais i archifo’r set ddata",
+            "reject": "Ni chymeradwywyd y cam o archifo’r set ddata"
+          }
+        },
+        "unarchive": {
+          "requested": {
+            "heading": "A ydych chi’n cymeradwyo’r cam o ddadarchifo’r set ddata hon?",
+            "form": {
+              "decision": {
+                "options": {
+                  "yes": {
+                    "label": "Ydw"
+                  },
+                  "no": {
+                    "label": "Nac ydw"
+                  }
+                },
+                "error": {
+                  "missing": "Dewiswch ydw os ydych chi’n cymeradwyo’r cam o ddadarchifo’r set ddata hon"
+                }
+              },
+              "reason": {
+                "label": "Nodwch y rheswm a’r camau gofynnol",
+                "error": {
+                  "missing": "Nodwch pam nad ydych chi’n cymeradwyo’r cam o ddadarchifo’r set ddata hon a’r camau gofynnol"
+                }
+              }
+            }
+          },
+          "flash": {
+            "approve": "Cymeradwywyd y cais i ddadarchifo’r set ddata",
+            "reject": "Ni chymeradwywyd y cam o ddadarchifo’r set ddata"
+          }
+        }
+      }
+    }
+  },
+  "translations": {
+    "export": {
+      "heading": "Allgludo meysydd testun i'w cyfieithu",
+      "table": {
+        "field": "Maes testun",
+        "value": "Testun",
+        "action": "Newid dolen"
+      },
+      "field": {
+        "title": "Teitl",
+        "summary": "Crynodeb o'r set ddata a newidynnau",
+        "collection": "Cyfrifo neu gasglu data",
+        "quality": "Ansawdd ystadegol",
+        "roundingDescription": "Wedi'i dalgrynnu",
+        "reason": "Rheswm y diweddariad"
+      },
+      "dimension": "{{value}} enw dimensiwn",
+      "measure": "{{value}} enw mesur",
+      "link": "Adroddiad cysylltiedig",
+      "buttons": {
+        "export": "Allgludo CSV",
+        "change": "Newid"
+      }
+    },
+    "import": {
+      "heading": "Mewngludo ffeil cyfieithiad",
+      "heading_preview": "Gwirio'r testun a gyfieithwyd",
+      "note": "Dim ond os bydd wedi cael ei llenwi y byddwch yn gallu mewngludo ffeil y cyfieithiad.",
+      "form": {
+        "file": {
+          "label": "Rhaid i'r ffeil fod mewn fformat CSV",
+          "error": {
+            "missing": "Dewis ffeil y cyfieithiad a lanwyd i'w lanlwytho",
+            "invalid": "Nid oedd modd lanlwytho'r ffeil a ddewiswyd. Gwiriwch eich bod wedi defnyddio ffeil y cyfieithiad a allgludwyd ar gyfer y set ddata hon, ac nad ydych chi wedi newid unrhyw rai o'r gwerthoedd yn y brif golofn.",
+            "values": "Rhaid i ffeil y cyfieithiad gael ei llenwi ar gyfer y ddwy iaith"
+          }
+        }
+      },
+      "buttons": {
+        "import": "Mewngludo CSV",
+        "confirm": "Parhau"
+      },
+      "table": {
+        "field": "Maes testun",
+        "english": "Testun (Saesneg)",
+        "welsh": "Testun (Cymraeg)"
+      }
+    }
+  },
+  "developer": {
+    "heading": "Offerynnau Datblygwr",
+    "list": {
+      "heading": "Rhestru Setiau Data",
+      "details": "Manylion",
+      "overview": "Trosolwg",
+      "search": {
+        "placeholder": "Chwilio setiau data yn ôl teitl neu id",
+        "button": "Chwilio"
+      },
+      "error": {
+        "no_datasets": "Ni restrir unrhyw setiau data yn y cronfeydd data ar hyn o bryd.  Os oes angen help arnoch, cysylltwch ag aelod o’r tîm datblygu."
+      },
+      "table": {
+        "id": "ID",
+        "title": "Teitl",
+        "group": "Grŵp",
+        "revision_by": "Awdur",
+        "last_updated": "Diweddarwyd y tro diwethaf",
+        "dataset_status": "Statws y set ddata",
+        "publish_status": "Statws cyhoeddi",
+        "not_translated": "Heb ei gyfieithu eto",
+        "actions": "Gweithredoedd"
+      }
+    },
+    "display": {
+      "heading": "Dangos Set Ddata",
+      "fact_table": "Tabl Ffeithiau",
+      "data_type": "Math Data DuckDB",
+      "created_by_id": "Crëwyd Gan",
+      "measure": "Mesur",
+      "show_measure_table": "Dangos Tabl Mesur",
+      "show_lookup_table_details": "Dangos manylion y tabl am-edrych",
+      "reference": "Cyfeiriad",
+      "format": "Fformat",
+      "decimals": "Lleoedd degol",
+      "sort_order": "Trefn Ddidoli",
+      "hierarchy": "Hierarchiaeth",
+      "file_type": "Math o ffeil",
+      "hash": "SHA256 Hash",
+      "uploaded_at": "Lanlwythwyd ar",
+      "live": "Dyddiad byw",
+      "id": "ID",
+      "name": "Enw",
+      "title": "Teitl",
+      "description": "Disgrifiad",
+      "notes": "Nodiadau",
+      "contents": "Cynnwys",
+      "summary": "Crynodeb",
+      "dimension": "Dimensiwn",
+      "start_revision": "Cychwyn Diwygio ID",
+      "index": "Mynegai",
+      "type": "Math",
+      "created_at": "Dyddiad Creu",
+      "created_by": "Crëwyd Gan",
+      "revision": "Diwygio",
+      "import": "Mewngludo Ffeil",
+      "imports": "Ffeiliau a Fewngludwyd",
+      "download": "Lawrlwytho",
+      "download_file": "Lawrlwytho Ffeil",
+      "location": "Lleoliad",
+      "filename": "Enw ffeil",
+      "mime_type": "Math Meim",
+      "fact_tables": "Tabl Ffeithiau",
+      "fact_table_column": "Colofn tabl ffeithiau",
+      "join_column": "Cysylltu Colofn",
+      "extractor": "Echdynnwr",
+      "show_extractor": "Dangos Echdynnwr",
+      "metadata": "Metadata",
+      "show_metadata": "Dangos Metadata",
+      "all_files": "Pob Ffeil",
+      "files": "Ffeiliau",
+      "download_files": "Lawrlwytho Ffeiliau",
+      "error": {
+        "no_dimensions": "Ni chwblhawyd y set ddata hon gyda dimensiynau",
+        "no_revisions": "Ni chwblhawyd y set ddata hon gyda diwygiadau",
+        "no_description": "Nid oes disgrifiad ar gael"
+      }
+    }
+  },
+  "errors": {
+    "confirm": {
+      "missing": "Mae angen i chi gadarnhau neu wrthod y ffeil a lanlwythwyd gan ddefnyddio'r botymau ar ddiwedd y rhagolwg"
+    },
+    "session": {
+      "current_dataset_missing": "Ni ellir canfod tabl data. Ceisiwch lanlwytho tabl data.",
+      "current_revision_missing": "Ni ellir canfod tabl data. Ceisiwch lanlwytho tabl data.",
+      "current_import_missing": "Ni ellir canfod tabl data. Ceisiwch lanlwytho tabl data.",
+      "no_sources_on_import": "Nid yw'r tabl data a ddewiswyd yn cynnwys unrhyw ddimensiynau. Gwiriwch bod y tabl data yn gywir."
+    },
+    "sources": {
+      "unknowns_found": "Dewiswch yr hyn y mae pob colofn yn y tabl data yn ei gynnwys",
+      "no_notes_column": "Dylai fod un colofn yn y tabl data ar gyfer codau nodiadau. Gwiriwch eich bod wedi dewis y dewisiadau cywir neu gwiriwch bod y tabl data yn gywir.",
+      "multiple_datavalues": "Dylai fod un colofn yn unig yn y tabl data ar gyfer gwerthoedd data. Gwiriwch eich bod wedi dewis y dewisiadau cywir neu gwiriwch bod y tabl data yn gywir.",
+      "multiple_footnotes": "Dylai fod un colofn yn unig yn y tabl data ar gyfer codau nodiadau. Gwiriwch eich bod wedi dewis y dewisiadau cywir neu gwiriwch bod y tabl data yn gywir.",
+      "multiple_measures": "Dylai fod un colofn yn unig yn y tabl data ar gyfer mathau data neu fesur. Gwiriwch eich bod wedi dewis y dewisiadau cywir neu gwiriwch bod y tabl data yn gywir.",
+      "dimension_creation_failed": "Nid oedd modd creu dimensiynau. Gwiriwch eich bod wedi dewis y dewisiadau cywir neu gwiriwch bod y tabl data yn gywir."
+    },
+    "preview": {
+      "failed_to_get_preview": "Nid oedd modd creu rhagolwg o'r tabl. Gwiriwch eich bod wedi ychwanegu data cyfeirio i bob dimensiwn neu bod y tabl data yn gywir.",
+      "remove_error": "Nid oedd modd gwaredu'r ffeil a lanlwythwyd o'r gweinydd. Rhowch gynnig arall ar wneud hyn neu cysylltwch â'r tîm cymorth.",
+      "confirm_error": "Cadarnhau neu wrthod y ffeil a lanlwythwyd",
+      "revision_missing": "Mae diwygiad ar goll o'r set ddata hon",
+      "import_missing": "Mae mewngludiad ar goll o'r set ddata hon",
+      "invalid_download_format": "Dewis lawrlwytho fersiwn CSV, Parquet, Excel neu DuckDB o'r set ddata",
+      "select_action": "Dewis a oes angen i chi lanlwytho tabl data gwahanol neu newid y diffiniad o'r hyn y mae pob colofn yn y tabl data yn ei gynnwys"
+    },
+    "preview_failure": {
+      "heading": "Methwyd creu rhagolwg o set ddata {{datasetTitle}}",
+      "message": "Aeth rhywbeth o'i le wrth geisio creu rhagolwg",
+      "error": "Nid oeddem wedi gallu creu rhagolwg o'r set ddata oherwydd gwall annisgwyl ar y gweinydd.",
+      "generation_fail": "Methwyd cynhyrchu ciwb",
+      "no_preview": "Nid oedd modd cynhyrchu ciwb, felly nid oes dewisiadau lawrlwytho a gweld rhagolwg o'r tabl ar gael. Gwiriwch eich bod wedi ychwanegu data cyfeirio i bob dimensiwn neu bod y tabl data yn gywir.",
+      "try_again": "Ail-lwytho'r dudalen"
+    },
+    "datalake_error": "Ni fu modd cysylltu â Llyn Data",
+    "blob_storage_errror": "Ni fu modd cysylltu â Gwasanaeth Storio Blob",
+    "problem": "Mae problem wedi codi",
+    "try_later": "Rhowch gynnig arall yn nes ymlaen",
+    "name_missing": "Mae enw'r set ddata ar goll",
+    "dataset_missing": "Ni chanfuwyd unrhyw set ddata sydd â'r ID hwn",
+    "dimension_validation": {
+      "duplicate_descriptions_or_notes": "Mae'r colofnau disgrifiadau yn y tabl am-edrych yr un fath ym mhob iaith. Rhaid darparu disgrifiadau ym mhob iaith ofynnol.",
+      "fact_table_creation_failed": "Nid oedd modd i'r system greu tabl ffeithiau. Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth.",
+      "items_not_in_category": "Mae gwerthoedd cyfeirio yn y dimensiwn nad ydynt yn y categori data a ddewiswyd gennych. Gwiriwch eich bod wedi dewis y math cywir o ddata.",
+      "lookup_not_supported": "Nid oedd modd adnabod y ffeil a lanlwythwyd gennych. Gwiriwch bod y ffeil yn y fformat cywir.",
+      "lookup_table_loading_failed": "Nid oedd modd i'r system ychwanegu tabl am-edrych. Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth.",
+      "missing_languages": "Nid yw'r tabl am-edrych yn cynnwys disgrifiadau yn yr ieithoedd canlynol: $t({{languages}}).",
+      "no_reference_data_categories_present": "Ceir gwerthoedd cyfeirio yn y dimensiwn nad ydynt yn y categori data a ddewisoch chi. Gwiriwch eich bod wedi dewis y math data cywir.",
+      "no_reference_match": "Ceir gwerthoedd cyfeirio yn y dimensiwn nad ydynt yn y categori data a ddewisoch chi. Gwiriwch eich bod wedi dewis y math data cywir.",
+      "non_numerical_values_present": "Mae'r dimensiwn yn cynnwys gwerthoedd nad ydynt yn rhai rhifol. Gwiriwch eich bod wedi dewis y math data cyfeirio cywir a bod eich tabl data yn gywir.",
+      "primary_key_failed": "Ceir cyfeiriadau dyblyg yn eich tabl am-edrych. Gwaredwch unrhyw gynnwys dyblyg o'ch tabl am-edrych a'i lanlwytho eto.",
+      "reference_data_preview_failed": "Nid oedd y system wedi gallu ychwanegu data cyfeirio. Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth.",
+      "reference_data_validation_failed": {
+        "": "Nid oedd modd ychwanegu data cyfeirio i'r ciwb. Gwiriwch eich bod wedi dewis math cywir y data cyfeirio a bod eich tabl data yn gywir."
+      },
+      "some_references_failed_to_match": "Ni ellir cyfateb data cyfeirio i'r tabl data. Gwiriwch eich bod wedi dewis math cywir y data cyfeirio a bod eich tabl data yn gywir.",
+      "to_many_categories_present": "Ceir gwerthoedd cyfeirio yn y dimensiwn nad ydynt yn y categori data a ddewisoch chi. Gwiriwch eich bod wedi dewis y math data cywir.",
+      "unknown_error": "Aeth rhywbeth o'i le wrth ychwanegu'r data cyfeirio i'r ciwb. Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth.",
+      "unknown_reference_data_items": "Ni ellir cyfateb data cyfeirio i'r tabl data. Gwiriwch eich bod wedi dewis math cywir y data cyfeirio a bod eich tabl data yn gywir.",
+      "unknown_type": "Ni chefnogir y math o ddata dimensiwn a ddewisoch chi. Dylech ddewis 'Rhywbeth arall' a lanlwytho tabl am-edrych."
+    },
+    "measure_validation": {
+      "duplicate_descriptions_or_notes": "Mae'r colofnau disgrifiadau yn y tabl am-edrych mesur yr un peth ym mhob iaith. Rhaid darparu disgrifiadau ym mhob iaith ofynnol.",
+      "extracting_data_failed": "Nid oedd modd ychwanegu tabl am-edrych mesur i'r ciwb. Gwiriwch eich bod wedi lanlwytho'r tabl am-edrych cywir.",
+      "invalid_decimals_present": "Dim ond gwerthoedd cyfanrifol degol ddylai fod yn y golofn ddegol yn y tabl am-edrych. Cywirwch y tabl am-edrych mesur a'i lanlwytho eto.",
+      "invalid_formats_present": "Dim ond rhif degol, arnawf, cyfanrif, hir, canran, llinyn, testun, dyddiad, dyddiadamser neu amser ddylai fod yn y golofn ddegol yn y tabl am-edrych mesur. Cywirwch y tabl am-edrych mesur a'i lanlwytho eto.",
+      "missing_languages": "Nid yw'r tabl am-edrych mesur yn cynnwys disgrifiadau yn yr ieithoedd canlynol: $t({{languages}}).",
+      "no_description_columns": "Nid yw'r tabl am-edrych mesur yn cynnwys unrhyw golofnau disgrifiad. Cywirwch y tabl am-edrych mesur a'i lanlwytho eto.",
+      "no_join_column": "Nid oedd modd ychwanegu'r tabl am-edrych mesur i'r ciwb. Gwiriwch bod y tabl am-edrych mesur yn cynnwys colofn codcyf. Cywirwch y tabl am-edrych mesur a'i lanlwytho eto.",
+      "no_reference_match": "Ni ellir cyfateb y tabl am-edrych mesur gyda'r tabl data. Gwiriwch eich bod wedi lanlwytho'r tabl am-edrych mesur cywir a bod eich tabl data yn gywir.",
+      "primary_key_failed": "Mae cyfeiriadau dyblyg yn eich tabl am-edrych mesur. Gwaredwch unrhyw elfennau dyblyg o'ch tabl am-edrych mesur a'i lanlwytho eto.",
+      "some_references_failed_to_match": "Ni ellir cyfateb y tabl am-edrych mesur gyda'r tabl data. Gwiriwch eich bod wedi lanlwytho'r tabl am-edrych cywir a bod eich tabl data yn gywir.",
+      "unknown_error": "Nid oedd modd i'r system ychwanegu'r tabl am-edrych mesur i'r ciwb. Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth."
+    },
+    "file_validation": {
+      "invalid_decimals_present": "Dim ond gwerthoedd cyfanrifol cadarnhaol ddylai fod yn y golofn ddegol yn y tabl am-edrych mesur. Cywirwch y tabl am-edrych mesur a'i lanlwytho eto.",
+      "wrong_data_type_in_reference": "Ni ellir cyfateb y tabl am-edrych gyda'r tabl data. Gwiriwch eich bod wedi lanlwytho'r tabl am-edrych cywir a bod eich tabl data yn gywir.",
+      "unknown_mime_type": "Rhaid i'r ffeil a ddewisir fod mewn fformat CSV, Excel (XLSX), JSON neu Parquet",
+      "unknown_file_format": "Rhaid i'r ffeil a ddewisir fod mewn fformat CSV, Excel (XLSX), JSON neu Parquet",
+      "invalid_unicode": "Rhaid i ffeiliau CSV a JSON fod mewn fformat UTF-8. Cadwch y ffeil yn y fformat cywir a'i lanlwytho eto.",
+      "missing_languages": "Nid yw'r tabl am-edrych yn cynnwys disgrifiadau ym mhob iaith ofynnol",
+      "invalid_csv": "Nid oedd modd lanlwytho'r ffeil CSV a ddewiswyd. Gwiriwch bod y ffeil yn gywir a rhowch gynnig arall.",
+      "invalid_json": "Nid oedd modd lanlwytho'r ffeil JSON a ddewiswyd. Gwiriwch bod y ffeil yn gywir a rhowch gynnig arall.",
+      "fact_table": "Nid yw'r system wedi gallu creu tabl ffeithiau. Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth.",
+      "datalake": "Nid oedd modd canfod ffeil ofynnol yn lle storio data y gwasanaeth. Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth.",
+      "unknown": "Aeth rhywbeth o'i le gyda'r system. Rhowch gynnig arall yn nes ymlaen neu cysylltwch â'r tîm cymorth."
+    },
+    "dimension": {
+      "name_missing": "Nodwch yr hyn y dylid galw'r dimensiwn hwn ar wefan StatsCymru",
+      "name_too_long": "Rhaid i enw'r dimensiwn fod yn 256 nod neu lai",
+      "naming_failed": "Nid oedd modd ychwanegu enw'r dimensiwn. Rhowch gynnig arall.",
+      "illegal_characters": "Dim ond llythrennau, rhifau a nodau \"£ $ € ¢ % ( ) _ - +\" y gall enw dimensiwn ei gynnwys",
+      "dimension_period_type_required": "Dewis a yw'r dimensiwn yn cynnwys cyfnodau neu bwyntiau penodol",
+      "dimension_type_required": "Dewis y math o ddata sydd yn y dimensiwn hwn",
+      "year_type_required": "Dewis y math o flwyddyn y mae'r dimensiwn yn ei chynrychioli",
+      "year_format_required": "Dewis y fformat a ddefnyddir ar gyfer blynyddoedd yn y dimensiwn",
+      "shortest_period_required": "Dewis y cyfnodau byrraf yn y dimensiwn",
+      "quarter_type_required": "Dewis y fformat a ddefnyddir ar gyfer chwarteri yn y dimensiwn",
+      "quarter_total_type_required": "Dewis a ddefnyddir pumed chwarter i gynrychioli cyfansymiau blynyddol",
+      "month_type_required": "Dewis y fformat a ddefnyddir ar gyfer misoedd yn y dimensiwn",
+      "number_type_required": "Dewis pa fath o rifau sydd yn y dimensiwn hwn",
+      "invalid_unicode": "Rhaid i ffeiliau CSV a JSON fod mewn fformat UTF-8. Cadwch y ffeil yn y fformat cywir a'i lanlwytho eto.",
+      "start_date_required": "Mae gofyn cael dyddiad cychwyn ar gyfer mathau eraill o flwyddyn",
+      "start_day_must_be_a_number": "Rhaid i'r diwrnod fod yn rhif rhwng 1 a 31",
+      "start_month_must_be_a_number": "Rhaid i'r mis fod yn rhif rhwng 1 a 12",
+      "start_date_must_be_valid": "Rhaid i'r dyddiad cychwyn fod yn ddilys"
+    },
+    "upload": {
+      "no_csv": "Dewis tabl am-edrych",
+      "no_csv_data": "Dewis tabl am-edrych"
+    },
+    "not_found": "Ni ddaethpwyd o hyd i'r dudalen",
+    "server_error": "Mae gwall anhysbys wedi digwydd, rhowch gynnig arall yn nes ymlaen",
+    "forbidden": {
+      "heading": "Nid oes gennych chi ganiatâd i droi at y dudalen hon",
+      "description": "Os ydych chi'n credu y dylech fod yn gallu troi at y dudalen hon, dylech gysylltu â gweinyddwr yn y gwasanaeth."
+    },
+    "dimension_reset": "Aeth rhywbeth o'i le wrth geisio ailosod y dimensiwn",
+    "fact_table_validation": {
+      "incomplete_fact": "Mae'r tabl data yn cynnwys {{count}} achos o ffeithiau anghyflawn",
+      "incomplete_fact_500": "Mae'r tabl data yn cynnwys {{count}} achos neu fwy o ffeithiau anghyflawn",
+      "incomplete_fact_missing": "Mae'r tabl data yn cynnwys nifer anhysbys o ffeithiau anghyflawn",
+      "incomplete_fact_info": "Dylech gywiro eich tabl data a'i lanlwytho eto.",
+      "incomplete_fact_summary": "Ffeithiau anghyflawn",
+      "incomplete_table_summary": "Tabl yn cynnwys {{rows}} llinell o ffeithiau anghyflawn.",
+      "incomplete_table_summary_500": "Tabl yn cynnwys {{rows}} llinell gyntaf o ffeithiau anghyflawn.",
+      "change_data_table": "Disodli'r tabl data",
+      "duplicate_fact": "Mae'r tabl data yn cynnwys {{count}} achos neu fwy o ffeithiau dyblyg",
+      "duplicate_fact_500": "Mae'r tabl data yn cynnwys {{count}} achos o ffeithiau dyblyg",
+      "duplicate_fact_missing": "Mae'r tabl data yn cynnwys nifer anhysbys o ffeithiau dyblyg",
+      "unknown_duplicate_fact": "Mae'r tabl data yn cynnwys un ffaith ddyblyg neu fwy sydd eisoes yn y ciwb.",
+      "duplicate_fact_info": "Dylech gywiro eich tabl data a'i lanlwytho eto.",
+      "change_sources_action": "Newid yr hyn sydd ym mhob colofn",
+      "duplicate_fact_summary": "Ffeithiau dyblyg",
+      "duplicate_table_summary": "Dangos Tabl sy'n cynnwys {{rows}} llinell o ffeithiau dyblyg",
+      "duplicate_table_summary_500": "Dangos Tabl sy'n cynnwys {{rows}} llinell gyntaf o ffeithiau dyblyg",
+      "bad_note_codes": "Mae'r tabl dyddiad yn cynnwys {{count}} achos o godau nodiadau heb eu hadnabod",
+      "bad_note_codes_500": "Mae'r tabl dyddiad yn cynnwys {{count}} achos neu fwy o godau nodiadau heb eu hadnabod",
+      "bad_note_codes_missing": "Mae'r tabl dyddiad yn cynnwys nifer anhysbys o godau nodiadau",
+      "bad_node_code_fact_summary": "Ffeithiau gyda chodau nodiadau heb eu hadnabod",
+      "bad_node_code_table_summary": "Dangos Tabl sy'n cynnwys {{rows}} llinell gyda chodau heb eu hadnabod",
+      "bad_node_code_table_summary_500": "Dangos Tabl sy'n cynnwys {{rows}} llinell gyntaf gyda chodau heb eu hadnabod",
+      "bad_node_code_info": "Dylech wirio eich bod wedi defnyddio codau nodiadau safonol. Cywirwch eich tabl data a'i lanlwytho eto.",
+      "unmatched_columns": "Mae’r tabl data a lanlwythwyd yn cynnwys penawdau colofnau nad ydynt yn cyfateb â’r tabl data a lanlwythwyd ar gyfer y set ddata hon yn wreiddiol.  Gwiriwch bod y tabl data a ddiweddarwyd yn gywir, a’i lanlwytho eto."
+    }
+  },
+  "filters": {
+    "select_all": "Dewiswch yr holl werthoedd <span class=\"govuk-visually-hidden\">ar gyfer {{columnName}}</span>",
+    "deselect_all": "Dad-ddewiswch yr holl werthoedd <span class=\"govuk-visually-hidden\">ar gyfer {{columnName}}</span>",
+    "select_all_level": "Dewiswch yr holl werthoedd ar y lefel hon <span class=\"govuk-visually-hidden\">ar gyfer {{columnName}}</span>",
+    "deselect_all_level": "Dad-ddewiswch yr holl werthoedd ar y lefel hon <span class=\"govuk-visually-hidden\">ar gyfer {{columnName}}</span>",
+    "clear": "Clirio popeth",
+    "no_filter": "Heb ei hidlo <span class=\"govuk-visually-hidden\"> am {{columnName}}</span>",
+    "summary": "<span class=\"number-selected\">{{filtered}}</span> o {{total}} wedi'u dewis",
+    "non-filtered-summary": "{{total}} dewis y mae modd eu dewis",
+    "search": {
+      "placeholder": "Teipiwch i ddod o hyd i werthoedd",
+      "aria": "Chwilio gwerthoedd {{columnName}}",
+      "no_match": "Nid oes gwerthoedd yn cyfateb â'ch chwiliad"
+    },
+    "apply_all_selections": "Cymhwyso’r holl ddewisiadau",
+    "select_all_variables": "Ailosod yr holl hidlwyr",
+    "active_filters_notice": "Mae newidynnau yn y tabl hwn wedi'u hidlo. Gallwch newid pa werthoedd sy'n cael eu dangos yn y tabl yn y ddewislen 'Hidlwyr newidynnau'.",
+    "pivot_hidden_notice": "Dim ond data ar gyfer 2 set o newidynnau ar y tro y gall eich tabl presennol ei ddangos. Rhaid i bob newidyn arall gael ei gynrychioli gan un gwerth. Gallwch newid pa newidynnau a gwerthoedd sy'n cael eu dangos yn eich tabl.",
+    "disabled_filters_notice": "Byddwch yn gallu newid y dewisiadau hidlo ar ôl i chi ddewis sut i weld y data.",
+    "no_values_selected": "Dewiswch o leiaf 1 gwerth ar gyfer y newidyn hwn<span class=\"govuk-visually-hidden\"> {{columnName}}</span>",
+    "measure": "Disgrifiad o’r data",
+    "description_info": "Mae hyn yn nodi beth mae gwerth data yn ei gynrychioli"
+  },
+  "consumer_view": {
+    "tabs": {
+      "data": "Gweld data",
+      "history": "Hanes",
+      "about": "Am y set ddata hon",
+      "downloads": "Lawrlwytho data"
+    },
+    "history": {
+      "updates": "Diweddariadau",
+      "initial_publication": "Set ddata a gyhoeddwyd gyntaf."
+    },
+    "no_data": "Dim data ar gael ar gyfer yr hidlwyr a ddewiswyd. Rhowch gynnig ar ddewis gwahanol.",
+    "filters": "Hidlwyr",
+    "page_size": "Rhesi fesul tudalen",
+    "apply_filters": "Gweithredu",
+    "start_date": "Dyddiad Cychwyn",
+    "end_date": "Dyddiad Gorffen",
+    "archived_dataset": "Mae’r set ddata hon wedi cael ei harchifo ac ni fydd yn cael ei diweddaru mwyach.",
+    "archived_dataset_with_replacement": "Mae’r set ddata hon wedi cael ei harchifo.",
+    "archived_dataset_replacement_link": "Gweld y set ddata newydd yn ei lle",
+    "unpublished_dataset": "Mae'r set ddata hon wedi cael ei datgyhoeddi dros dro wrth i ni gymryd camau pwysig i'w thrwsio. Pan gaiff ei hailgyhoeddi, nodir unrhyw newidiadau yn glir yn hanes y set ddata.",
+    "downloads": {
+      "type": {
+        "heading": "Dewiswch beth i'w lawrlwytho",
+        "options": {
+          "filtered": {
+            "label": "Tabl presennol yn y tab 'Gweld data'"
+          },
+          "full": {
+            "label": "Set ddata lawn gyda phob newidyn a gwerthoedd data"
+          }
+        }
+      },
+      "file_type": {
+        "heading": "Dewiswch fformat lawrlwytho",
+        "options": {
+          "csv": {
+            "label": "CSV",
+            "hint": "Yn cynnwys y set ddata yn unig"
+          },
+          "excel": {
+            "label": "Excel",
+            "hint": "Yn cynnwys y set ddata yn unig"
+          },
+          "json": {
+            "label": "JSON",
+            "hint": "Yn cynnwys y set ddata yn unig"
+          }
+        }
+      },
+      "number_formatting": {
+        "heading": "Dewiswch fformat rhifau",
+        "options": {
+          "formatted": {
+            "label": "Rhifau wedi'u fformatio",
+            "hint": "Mae hyn yn cynnwys talgrynnu i leoedd degol a chomas er mwyn gwahanu miloedd"
+          },
+          "unformatted": {
+            "label": "Rhifau heb eu fformatio"
+          }
+        }
+      },
+      "extended": {
+        "heading": "Dewiswch a ddylid cynnwys codau cyfeirio a hierarchiaethau",
+        "description": {
+          "reference_codes": "Mae codau cyfeirio yn ddynodwyr unigryw ar gyfer gwerthoedd newidyn penodol, fel ardaloedd daearyddol",
+          "hierarchies": "Mae hierarchiaethau'n dangos sut mae gwerthoedd newidyn yn cael eu grwpio gyda'i gilydd, fel pa ardaloedd daearyddol sydd ym mha ardaloedd daearyddol mwy",
+          "hidden": "Os oes gan y tabl presennol newidynnau cudd, ni allwch ei lawrlwytho gyda chodau cyfeirio a hierarchiaethau"
+        },
+        "options": {
+          "yes": {
+            "label": "Iawn",
+            "hint": "Bydd y rhain yn cael eu cynnwys fel colofnau ychwanegol yn y tabl a lawrlwythwyd"
+          },
+          "no": {
+            "label": "Na"
+          }
+        }
+      },
+      "language": {
+        "heading": "Dewiswch iaith",
+        "options": {
+          "english": {
+            "label": "Saesneg"
+          },
+          "welsh": {
+            "label": "Cymraeg"
+          }
+        }
+      },
+      "metadata": {
+        "heading": "Metadata",
+        "description": "Ni chaiff y metadata ar gyfer y set ddata hon ei gynnwys pan fyddwch yn lawrlwytho'r data. Gallwch lawrlwytho hwn ar wahân. Mae hyn yn cynnwys yr holl wybodaeth o dab 'Am y set ddata hon'.",
+        "button": "Lawrlwytho metadata"
+      },
+      "button": "Lawrlwytho data"
+    },
+    "data_table": {
+      "heading": "Tabl",
+      "buttons": {
+        "copy_link": "Copïo dolen i'r tabl hwn",
+        "download": "Lawrlwytho'r tabl hwn"
+      },
+      "copy_success": "Dolen wedi'i chopïo i'ch clipfwrdd"
+    },
+    "apply_page_size": "Gweithredu rhesi"
+  },
+  "routes": {
+    "healthcheck": "gwiriad iechyd",
+    "feedback": "adborth",
+    "dataset": "set ddata",
+    "publish": "cyhoeddi",
+    "start": "cychwyn",
+    "title": "teitl",
+    "preview": "rhagolwg",
+    "upload": "lanlwytho",
+    "confirm": "cadarnhau",
+    "sources": "ffynonellau",
+    "source_confirmation": "ffynhonnell-cadarnhad",
+    "tasklist": "rhestr tasgau"
+  },
+  "admin": {
+    "group": {
+      "list": {
+        "heading": "Grwpiau",
+        "table": {
+          "name": "Enw",
+          "email": "Cyswllt",
+          "user_count": "Defnyddwyr",
+          "dataset_count": "Setiau data"
+        },
+        "buttons": {
+          "add": "Ychwanegu grŵp"
+        }
+      },
+      "view": {
+        "details": {
+          "heading": "Manylion y grŵp",
+          "organisation": {
+            "heading": "Sefydliad",
+            "not_set": "Heb ei osod"
+          },
+          "email": {
+            "heading": "E-bost cysylltu",
+            "not_set": "Heb ei osod"
+          }
+        },
+        "users": {
+          "heading": "Defnyddwyr",
+          "none": "Dim defnyddwyr wedi'u neilltuo i'r grŵp hwn",
+          "table": {
+            "name": "Enw neu gyfeiriad e-bost",
+            "roles": "Rolau",
+            "status": "Statws"
+          }
+        },
+        "datasets": {
+          "heading": "Setiau data",
+          "dataset": "Mae {{count}} set ddata",
+          "dataset_other": "Mae {{count}} set ddata",
+          "some": "$t(admin.group.view.datasets.dataset, {\"count\": {{count}} }) wedi'u neilltuo i'r grŵp hwn",
+          "none": "Dim setiau data wedi'u neilltuo i'r grŵp hwn"
+        },
+        "buttons": {
+          "edit": "Newid manylion y grŵp"
+        }
+      },
+      "name": {
+        "heading": "Beth yw enw'r grŵp?",
+        "form": {
+          "name_en": {
+            "label": "Nodwch yr enw yn Saesneg",
+            "error": {
+              "missing": "Nodwch enw'r grŵp yn Saesneg"
+            }
+          },
+          "name_cy": {
+            "label": "Nodwch yr enw yn Gymraeg",
+            "error": {
+              "missing": "Nodwch enw'r grŵp yn Gymraeg"
+            }
+          }
+        },
+        "buttons": {
+          "create": "Creu grŵp",
+          "continue": "Parhau"
+        },
+        "error": {
+          "saving": "Mae problem wedi codi wrth gadw'r grŵp"
+        }
+      },
+      "organisation": {
+        "heading": "Pa sefydliad y mae'r grŵp yn perthyn iddo?",
+        "form": {
+          "organisation_id": {
+            "label": "Sefydliad",
+            "placeholder": "Dewis sefydliad",
+            "error": "Dewis y sefydliad y mae'r grŵp yn perthyn iddo"
+          }
+        },
+        "error": {
+          "saving": "Nid oedd modd cadw'r sefydliad. Rhowch gynnig arall yn nes ymlaen."
+        }
+      },
+      "email": {
+        "heading": "Beth yw'r cyfeiriad e-bost cyhoeddus ar gyfer setiau data yn y grŵp?",
+        "form": {
+          "email_en": {
+            "label": "Nodi'r cyfeiriad e-bost yn Saesneg",
+            "error": {
+              "missing": "Nodi cyfeiriad e-bost cyhoeddus ar gyfer setiau data yn y grŵp yn Saesneg",
+              "invalid": "Nodi cyfeiriad e-bost dilys ar gyfer y grŵp yn Saesneg"
+            }
+          },
+          "email_cy": {
+            "label": "Nodi'r cyfeiriad e-bost yn Gymraeg",
+            "error": {
+              "missing": "Nodi'r cyfeiriad e-bost cyhoeddus ar gyfer setiau data yn y grŵp yn Gymraeg",
+              "invalid": "Nodi cyfeiriad e-bost dilys ar gyfer y grŵp yn Gymraeg"
+            }
+          }
+        },
+        "success": {
+          "create": "Grŵp wedi'i greu yn llwyddiannus",
+          "update": "Grŵp wedi'i ddiweddaru yn llwyddiannus"
+        }
+      }
+    },
+    "user": {
+      "list": {
+        "heading": "Defnyddwyr",
+        "search": {
+          "placeholder": "Chwilio defnyddwyr yn ôl enw neu gyfeiriad e-bost",
+          "button": "Chwilio"
+        },
+        "table": {
+          "name": "Enw neu gyfeiriad e-bost",
+          "groups": "Grwpiau",
+          "login": "Mewngofnodiad diwethaf",
+          "status": "Statws"
+        },
+        "buttons": {
+          "add": "Ychwanegu defnyddiwr"
+        }
+      },
+      "create": {
+        "heading": "Beth yw cyfeiriad e-bost y defnyddiwr?",
+        "form": {
+          "email": {
+            "label": "Cyfeiriad e-bost",
+            "error": {
+              "missing": "Nodi cyfeiriad e-bost y defnyddiwr",
+              "invalid": "Nodi cyfeiriad e-bost dilys"
+            }
+          }
+        },
+        "buttons": {
+          "create": "Ychwanegu defnyddiwr",
+          "continue": "Parhau"
+        },
+        "success": "Defnyddiwr wedi'i greu yn llwyddiannus",
+        "error": {
+          "saving": "Mae problem wedi codi wrth gadw'r defnyddiwr",
+          "email_already_exists": "Mae defnyddiwr sydd â'r cyfeiriad e-bost hwn yn bodoli yn barod"
+        }
+      },
+      "view": {
+        "heading": "Beth ydych chi'n dymuno ei wneud?",
+        "details": {
+          "status": "Statws",
+          "email": "Cyfeiriad e-bost",
+          "login": "Mewngofnodiad diwethaf",
+          "service_admin": "Gweinyddwr gwasanaeth",
+          "developer": "Datblygwr"
+        },
+        "login_never": "Byth",
+        "groups": {
+          "heading": "Grwpiau",
+          "empty": "Dim grwpiau wedi'u neilltuo",
+          "table": {
+            "name": "Enw grŵp",
+            "roles": "Rolau"
+          }
+        },
+        "actions": {
+          "heading": "Gweithredoedd",
+          "edit_roles": {
+            "label": "Gweld neu newid rolau a grwpiau"
+          },
+          "deactivate": {
+            "label": "Analluogi defnyddiwr"
+          },
+          "reactivate": {
+            "label": "Ail-alluogi defnyddiwr"
+          }
+        }
+      },
+      "roles": {
+        "heading": "Pa rolau sydd gan {{userName}}?",
+        "service": {
+          "heading": "StatsCymru"
+        },
+        "form": {
+          "groups": {
+            "error": {
+              "invalid": "Dewis grŵp"
+            }
+          },
+          "roles": {
+            "options": {
+              "service_admin": {
+                "label": "Gweinyddwr gwasanaeth"
+              },
+              "developer": {
+                "label": "Datblygwr"
+              },
+              "editor": {
+                "label": "Golygydd"
+              },
+              "approver": {
+                "label": "Cymeradwywr"
+              }
+            },
+            "error": {
+              "invalid": "Dewis pa rolau sydd gan {{userName}} ar gyfer {{groupName}}"
+            }
+          }
+        },
+        "success": {
+          "create": "{{userName}} wedi'i ychwanegu",
+          "update": "{{userName}} wedi'i ddiweddaru"
+        }
+      },
+      "deactivate": {
+        "heading": "A ydych chi'n siŵr eich bod yn dymuno analluogi {{userName}}?",
+        "description": "Ni fydd y defnyddiwr hwn yn gallu mewngofnodi na golygu unrhyw setiau data.",
+        "success": "{{userName}} wedi'u hanalluogi",
+        "error": {
+          "saving": "Nid oedd modd analluogi'r defnyddiwr. Rhowch gynnig arall yn nes ymlaen."
+        }
+      },
+      "reactivate": {
+        "heading": "A ydych chi'n siŵr eich bod yn dymuno ail-alluogi {{userName}}?",
+        "description": "Bydd y defnyddiwr hwn yn gallu mewngofnodi ac ailgydio yn y rolau a neilltuwyd iddynt.",
+        "success": "{{userName}} wedi'u hail-alluogi",
+        "error": {
+          "saving": "Nid oedd modd ail-alluogi'r defnyddiwr. Rhowch gynnig arall yn nes ymlaen."
+        }
+      },
+      "badge": {
+        "status": {
+          "active": "Gweithredol",
+          "inactive": "Wedi'u hanalluogi"
+        }
+      }
+    }
+  },
+  "consumer": {
+    "global": {
+      "heading": "StatsCymru",
+      "not_prod": {
+        "warning": "Amgylchedd profi — nid ar gyfer cyhoeddi."
+      },
+      "phase_banner": {
+        "beta": "Beta",
+        "feedback": "Rydych chi'n edrych ar fersiwn newydd o StatsCymru.  Gallwch <a target=\"_blank\" href=\"{{url}}\" class=\"govuk-link\">roi adborth (yn agor mewn tab newydd)</a>.",
+        "research": "Gallwch hefyd <a target=\"_blank\" href=\"https://ymateb.gov.wales/s/GN6ZBG/?lang=1093993\" class=\"govuk-link\">gymryd rhan mewn ymchwil defnyddwyr</a> i'n helpu i wella'r gwasanaeth (yn agor mewn tab newydd)."
+      }
+    },
+    "search": {
+      "heading": "Chwilio StatsCymru",
+      "button": "Chwilio",
+      "result_count": "<strong>{{total}}</strong> canlyniadau",
+      "result_count_truncated": "Dangos y <strong>{{count}}</strong> cyntaf o <strong>{{total}}</strong> o ganlyniadau",
+      "no_results": {
+        "try_1": "Ceisiwch:",
+        "try_2": "ail-wirio eich sillafu",
+        "try_3": "chwilio eto gan ddefnyddio geiriau gwahanol"
+      }
+    },
+    "topic_list": {
+      "heading": "Darganfod ystadegau a data am Gymru",
+      "topics": "Pynciau",
+      "topic": "Pwnc",
+      "sub_topic": "Is-bwnc",
+      "api": "Pori fesul pwnc neu <a rel=\"noreferrer noopener\" target=\"_blank\" href=\"{{url}}\">gael mynediad API (yn agor mewn tab newydd, Saesneg yn unig)</a>.",
+      "dataset": {
+        "first_published": "Cyhoeddwyd yn gyntaf: {{published}}",
+        "last_updated": "Diweddarwyd:  {{updated}}",
+        "archived": "Archifwyd:  {{archived}}"
+      },
+      "status": {
+        "archived": "Wedi'i harchifo"
+      },
+      "sort": {
+        "label": "Trefnu yn ôl",
+        "options": {
+          "title_a_to_z": "Enw (A i Z)",
+          "title_z_to_a": "Enw (Z i A)",
+          "first_published": "Cyhoeddwyd gyntaf",
+          "last_updated": "Diweddarwyd ddiwethaf"
+        },
+        "button": "Gweithredu"
+      }
+    },
+    "list": {
+      "heading": "Darganfod ystadegau a data am Gymru",
+      "total_datasets": "setiau data"
+    }
+  },
+  "languages": {
+    "en": "Saesneg",
+    "cy": "Cymraeg"
+  },
+  "accessibility": {
+    "title": "Datganiad hygyrchedd ar gyfer StatsCymru"
+  },
+  "shorthand": {
+    "title": "Llaw-fer ar gyfer labelu gwerthoedd data"
+  },
+  "feedback": {
+    "heading": "Rhoi adborth am StatsCymru",
+    "form": {
+      "satisfaction": {
+        "label": "Yn gyffredinol, sut oeddech chi’n teimlo am y gwasanaeth a gawsoch heddiw?",
+        "options": {
+          "very_satisfied": {
+            "label": "Bodlon iawn"
+          },
+          "satisfied": {
+            "label": "Bodlon"
+          },
+          "neutral": {
+            "label": "Niwtral"
+          },
+          "dissatisfied": {
+            "label": "Anfodlon"
+          },
+          "very_dissatisfied": {
+            "label": "Anfodlon iawn"
+          }
+        },
+        "error": "Dewiswch sut ydych chi’n teimlo am y gwasanaeth a gawsoch chi heddiw"
+      },
+      "improve": {
+        "label": "Sut allem wella StatsCymru?",
+        "hint": "Ni ddylech gynnwys gwybodaeth bersonol, fel eich enw neu’ch cyfeiriad e-bost",
+        "error": "Nodwch sut y gallem wella StatsCymru"
+      },
+      "personal_details": {
+        "label": "Rhowch eich manylion os hoffech gael ymateb (dewisol)",
+        "name": {
+          "label": "Enw",
+          "error": "Nodwch eich enw"
+        },
+        "email": {
+          "label": "Cyfeiriad e-bost",
+          "error": "Nodwch gyfeiriad e-bost dilys",
+          "hint": "Dim ond er mwyn ymateb i'ch neges y byddwn yn defnyddio'r ffurflen hon"
+        }
+      },
+      "buttons": {
+        "submit": "Anfon adborth"
+      },
+      "success": "Diolch am eich adborth"
+    }
+  },
+  "summary": {
+    "title": "Crynodeb o newidynnau a gwerthoedd a ddewiswyd",
+    "headers": {
+      "variable": "Newidyn",
+      "visibility": "Gwelededd",
+      "values": "Gwerthoedd a ddewiswyd",
+      "action": "Gweithred"
+    },
+    "all_values": "Pob un o'r {{count}} gwerth",
+    "visibility": {
+      "shown": "Wedi'i ddangos yn y tabl",
+      "hidden": "Wedi'i guddio",
+      "columns": "Colofnau",
+      "rows": "Rhesi"
+    },
+    "unknown_value": "Anhysbys",
+    "more_values": "+ {{count}} yn rhagor (gweler hidlyddion newidyn)",
+    "actions": {
+      "change": "Newid gwerthoedd",
+      "change_single": "Newid gwerth",
+      "no_action": "Ni ellir newid y gwerth"
+    }
+  },
+  "table_chooser": {
+    "heading": "Dewis sut i weld y data",
+    "pivot": {
+      "label": "Creu eich tabl eich hun",
+      "hint": "Bydd gofyn i chi ddewis un newidyn ar gyfer colofnau'r tabl, ac un arall ar gyfer y rhesi"
+    },
+    "data": {
+      "label": "Gweld y set ddata lawn",
+      "hint": "Bydd y data yn cael ei ddangos gyda cholofnau ar gyfer pob un o'r newidynnau yn y set ddata, gyda gwerth data ar gyfer pob cyfuniad o newidynnau"
+    }
+  },
+  "columns_chooser": {
+    "heading": "Dewiswch newidyn ar gyfer colofnau'r tabl",
+    "intro": "Bydd gwerthoedd y newidyn hwn yn mynd ar draws brig eich tabl. Er enghraifft, ar gyfer newidyn sy'n cynnwys blynyddoedd, byddai gan bob blwyddyn ei golofn ei hun. Gallwch ddewis newidyn yn y ddewislen 'Hidlyddion newidynnau' i weld pa werthoedd sydd ynddo.",
+    "see_values": "Gweld gwerthoedd"
+  },
+  "rows_chooser": {
+    "heading": "Dewiswch newidyn ar gyfer rhesi'r tabl",
+    "intro": "Bydd gwerthoedd y newidyn hwn yn mynd i lawr ochr eich tabl. Er enghraifft, ar gyfer newidyn sy'n cynnwys blynyddoedd, byddai gan bob blwyddyn ei rhes ei hun. Gallwch ddewis newidyn yn y ddewislen 'Hidlyddion newidynnau' i weld pa werthoedd sydd ynddo."
+  },
+  "pivot_summary": {
+    "heading": "Adolygu gwerthoedd a ddewiswyd ar gyfer pob newidyn",
+    "intro-1": "Gallwch ddewis unrhyw werthoedd ar gyfer y newidynnau sy'n cael eu defnyddio fel colofnau a rhesi",
+    "intro-2": "Bydd y newidynnau eraill yn y set ddata wedi'u cuddio yn eich tabl, ond mae angen iddynt gael eu cynrychioli gan un gwerth"
+  },
+  "pivot": {
+    "filter_warning": "Dim ond un gwerth y gall newidynnau cudd yn eich tabl ei gynrychioli.",
+    "start_over": "Creu Tabl newydd",
+    "show_data": "Dangos pob newidyn yn y tabl",
+    "create_own": "Creu eich tabl eich hun"
+  }
+}
